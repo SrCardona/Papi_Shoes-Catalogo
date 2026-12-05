@@ -8,15 +8,19 @@ import { conPrecioVigente } from '../lib/temporada';
  * Incluye los filtros de precio y género que en la versión anterior existían
  * en el tipo pero nunca se aplicaban.
  */
-export function useCatalogFilters(base: Sneaker[], seed?: Partial<FilterState>) {
+export function useCatalogFilters(
+  base: Sneaker[],
+  seed?: Partial<FilterState>,
+  /** Los filtros con que arranca la vista, cuando se vuelve a ella con "atrás". */
+  inicial?: FilterState,
+) {
   /* Filtros, orden y topes del deslizador trabajan con el precio que rige hoy:
      en Black Friday, "menor precio" y el filtro de presupuesto tienen que ver
      los 164.900 que muestra la tarjeta, no el precio de lista. */
   const sneakers = useMemo(() => base.map(conPrecioVigente), [base]);
-  const [filters, setFilters] = useState<FilterState>({
-    ...DEFAULT_FILTERS,
-    ...seed,
-  });
+  const [filters, setFilters] = useState<FilterState>(
+    () => inicial ?? { ...DEFAULT_FILTERS, ...seed },
+  );
 
   /* La marca suelta y el grupo "Otras marcas" se excluyen, y la regla vive solo
      aquí: si cada pantalla tuviera que acordarse de limpiar el otro campo,
@@ -109,7 +113,13 @@ export function useCatalogFilters(base: Sneaker[], seed?: Partial<FilterState>) 
 
     const matched = sneakers.filter((s) => {
       if (filters.category !== 'all' && s.category !== filters.category) return false;
-      if (filters.gender !== 'all' && s.gender !== filters.gender) return false;
+      /* Un par unisex le sirve a los dos: entra en Dama y en Hombre. "Unisex"
+         muestra solo esos. Un par sin horma anotada cuenta como unisex. */
+      if (filters.gender !== 'all') {
+        const horma = s.gender ?? 'unisex';
+        if (filters.gender === 'unisex' ? horma !== 'unisex' : horma !== filters.gender && horma !== 'unisex')
+          return false;
+      }
       if (filters.brand && s.brand.toLowerCase() !== filters.brand.toLowerCase())
         return false;
       if (

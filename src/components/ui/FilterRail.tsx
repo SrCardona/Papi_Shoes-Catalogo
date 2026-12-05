@@ -31,7 +31,7 @@ const SORT_OPTIONS: { value: FilterState['sortBy']; label: string }[] = [
 const GENDERS: { value: 'all' | SneakerGender; label: string }[] = [
   { value: 'all', label: 'Todos' },
   { value: 'hombre', label: 'Hombre' },
-  { value: 'mujer', label: 'Mujer' },
+  { value: 'mujer', label: 'Dama' },
   { value: 'unisex', label: 'Unisex' },
 ];
 

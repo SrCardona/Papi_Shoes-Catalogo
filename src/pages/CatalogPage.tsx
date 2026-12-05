@@ -1,6 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
-import type { Sneaker, SneakerCategory } from '../types';
+import type { MutableRefObject } from 'react';
+import { useLocation, useNavigationType, useSearchParams } from 'react-router-dom';
+import type { FilterState, Sneaker, SneakerCategory } from '../types';
+import { guardarVista, leerVista, vieneDeNavegar } from '../lib/vistaCatalogo';
+import { cx } from '../lib/utils';
 import { useStore } from '../context/StoreContext';
 import { useCatalogFilters } from '../hooks/useCatalogFilters';
 import { useGrupoOtras } from '../hooks/useMarcasPorLinea';
@@ -17,6 +20,13 @@ import { CuentaRegresivaCorta } from '../components/blackfriday/CuentaRegresiva'
    completas en el celular, la tableta y el escritorio. */
 const PASO = 24;
 
+const HORMAS: { value: FilterState['gender']; label: string }[] = [
+  { value: 'all', label: 'Todos' },
+  { value: 'mujer', label: 'Dama' },
+  { value: 'hombre', label: 'Hombre' },
+  { value: 'unisex', label: 'Unisex' },
+];
+
 /**
  * La columnata del catálogo, montada por tandas.
  *
@@ -30,11 +40,17 @@ const PASO = 24;
 function ColumnataPorTandas({
   pares,
   lineaUnica,
+  inicial = PASO,
+  visiblesRef,
 }: {
   pares: Sneaker[];
   lineaUnica: boolean;
+  /** Tarjetas montadas al arrancar: al volver con "atrás", las que había. */
+  inicial?: number;
+  /** Dónde la página lee cuántas hay montadas, para guardarlo al salir. */
+  visiblesRef: MutableRefObject<number>;
 }) {
-  const [visibles, setVisibles] = useState(PASO);
+  const [visibles, setVisibles] = useState(inicial);
   const [paresPrevios, setParesPrevios] = useState(pares);
   const centinela = useRef<HTMLDivElement>(null);
 
@@ -44,6 +60,10 @@ function ColumnataPorTandas({
     setParesPrevios(pares);
     setVisibles(PASO);
   }
+
+  useEffect(() => {
+    visiblesRef.current = visibles;
+  }, [visibles, visiblesRef]);
 
   const quedan = pares.length - visibles;
 
@@ -112,6 +132,16 @@ export function CatalogPage({
     [category],
   );
 
+  /* Al volver de una ficha con "atrás", la vista arranca como se dejó:
+     filtros, tarjetas montadas y scroll. Antes volvía al principio y sin
+     filtros, y quien iba por el par 200 de los Nike talla 40 empezaba de cero.
+     Solo con "atrás" (POP): entrar por el menú es empezar una vista nueva. */
+  const location = useLocation();
+  const tipoNavegacion = useNavigationType();
+  const [vistaGuardada] = useState(() =>
+    tipoNavegacion === 'POP' && vieneDeNavegar() ? leerVista(location.key) : null,
+  );
+
   const {
     filters,
     updateFilters,
@@ -121,7 +151,52 @@ export function CatalogPage({
     availableSizes,
     priceBounds,
     activeFilterCount,
-  } = useCatalogFilters(sneakers, seed);
+  } = useCatalogFilters(sneakers, seed, vistaGuardada?.filtros);
+
+  const filtrosRef = useRef<FilterState>(filters);
+  const visiblesRef = useRef(vistaGuardada?.visibles ?? PASO);
+  useEffect(() => {
+    filtrosRef.current = filters;
+  }, [filters]);
+
+  /* El scroll se anota mientras se baja y no al salir: cuando el catálogo se
+     desmonta, la ficha ya está pintada y el navegador recortó el scroll a su
+     altura (en la prueba, 7.303 px quedaban guardados como 3.125). */
+  const scrollRef = useRef(vistaGuardada?.scrollY ?? 0);
+  useEffect(() => {
+    const anotar = () => {
+      scrollRef.current = window.scrollY;
+    };
+    window.addEventListener('scroll', anotar, { passive: true });
+    return () => window.removeEventListener('scroll', anotar);
+  }, []);
+
+  /* Se guarda al desmontar, que es cuando se abre una ficha. */
+  useEffect(() => {
+    const clave = location.key;
+    return () =>
+      guardarVista(clave, {
+        filtros: filtrosRef.current,
+        // Se quieren los valores del momento de salir, no los de cuando se montó.
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+        visibles: visiblesRef.current,
+        scrollY: scrollRef.current,
+      });
+  }, [location.key]);
+
+  /* El scroll se devuelve cuando las tarjetas ya están montadas. Se repite un
+     cuadro después porque las tarjetas fuera de pantalla arrancan con una altura
+     estimada (`content-visibility`) y al pintarse se ajusta unos píxeles. */
+  useEffect(() => {
+    if (!vistaGuardada) return;
+    const y = vistaGuardada.scrollY;
+    const ir = () => window.scrollTo({ top: y, left: 0, behavior: 'instant' as ScrollBehavior });
+    const uno = requestAnimationFrame(() => {
+      ir();
+      requestAnimationFrame(ir);
+    });
+    return () => cancelAnimationFrame(uno);
+  }, [vistaGuardada]);
 
   // La búsqueda del encabezado llega por querystring: /catalogo?q=jordan.
   // También se acepta /catalogo?marca=Adidas, que es el enlace directo a la
@@ -230,6 +305,22 @@ export function CatalogPage({
             </p>
           </div>
         )}
+        {/* La horma a la vista, sin abrir el panel de filtros: es lo primero que
+            descarta un cliente. Dama y Hombre incluyen los unisex (ver
+            `useCatalogFilters`), así que nadie se pierde un par que le sirve. */}
+        <div className="mt-7 flex flex-wrap gap-2.5" role="group" aria-label="Horma">
+          {HORMAS.map((h) => (
+            <button
+              key={h.value}
+              type="button"
+              aria-pressed={filters.gender === h.value}
+              onClick={() => updateFilters({ gender: h.value })}
+              className={cx('chip', filters.gender === h.value && 'chip-on')}
+            >
+              {h.label}
+            </button>
+          ))}
+        </div>
         {grupoActivo && incluye && (
           <p className="mt-4 text-lectura text-terciario max-w-xl">
             <span className="uppercase tracking-[0.2em] text-terciario">
@@ -259,7 +350,12 @@ export function CatalogPage({
             <p className="text-rotulo uppercase tracking-[0.22em] text-terciario mb-5 tabular-nums">
               {results.length} {results.length === 1 ? 'par' : 'pares'}
             </p>
-            <ColumnataPorTandas pares={results} lineaUnica={Boolean(category)} />
+            <ColumnataPorTandas
+              pares={results}
+              lineaUnica={Boolean(category)}
+              inicial={vistaGuardada?.visibles}
+              visiblesRef={visiblesRef}
+            />
           </>
         ) : (
           <EmptyState query={filters.searchQuery} onReset={resetFilters} />
