@@ -1,5 +1,5 @@
-import { useEffect } from 'react';
-import { Outlet, useLocation } from 'react-router-dom';
+import { useEffect, useRef } from 'react';
+import { Outlet, useLocation, useNavigationType } from 'react-router-dom';
 import { Navbar } from './Navbar';
 import { Footer } from './Footer';
 import { FloatingWhatsApp } from '../ui/FloatingWhatsApp';
@@ -8,6 +8,11 @@ import { Nieve } from '../navidad/Nieve';
 import { NAVIDAD } from '../../lib/temporada';
 import { cx } from '../../lib/utils';
 import { paginaFija, ponMetadatos } from '../../lib/meta';
+import { marcarNavegacion } from '../../lib/vistaCatalogo';
+
+/* Las vistas del catálogo devuelven solas su scroll al volver con "atrás"
+   (`CatalogPage`); aquí no se les sube la página encima. */
+const RUTAS_CON_VISTA = new Set(['/catalogo', '/originales', '/sneakers']);
 
 /**
  * Devuelve el scroll al inicio en cada cambio de vista.
@@ -19,8 +24,27 @@ import { paginaFija, ponMetadatos } from '../../lib/meta';
  */
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
+  const tipoNavegacion = useNavigationType();
+  const primeraRuta = useRef(true);
+
+  /* El navegador también intenta devolver el scroll al volver, pero lo hace
+     antes de que las tarjetas existan y deja la página en cualquier lado. */
+  useEffect(() => {
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  }, []);
+
+  /* Desde el primer cambio de ruta, un "POP" ya es un "atrás" de verdad y no
+     la carga de la página (ver `vistaCatalogo`). */
+  useEffect(() => {
+    if (primeraRuta.current) {
+      primeraRuta.current = false;
+      return;
+    }
+    marcarNavegacion();
+  }, [pathname]);
 
   useEffect(() => {
+    if (tipoNavegacion === 'POP' && !hash && RUTAS_CON_VISTA.has(pathname)) return;
     // Con ancla (por ejemplo /nosotros#entregas) mandamos el scroll a la
     // sección. Se aplaza un frame porque el destino todavía no está montado
     // en el momento en que cambia la ruta.
@@ -33,7 +57,7 @@ function ScrollToTop() {
     }
 
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' as ScrollBehavior });
-  }, [pathname, hash]);
+  }, [pathname, hash, tipoNavegacion]);
 
   return null;
 }
