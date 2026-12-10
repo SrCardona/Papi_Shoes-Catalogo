@@ -9,7 +9,8 @@ import { useCatalogFilters } from '../hooks/useCatalogFilters';
 import { useGrupoOtras } from '../hooks/useMarcasPorLinea';
 import { NO_ES_MARCA, esGrupoOtras, marcasVisiblesDelGrupo } from '../lib/marcas';
 import { Colonnade } from '../components/ui/SneakerColumn';
-import { FilterRail } from '../components/ui/FilterRail';
+import { FilterRail, PanelFiltros } from '../components/ui/FilterRail';
+import type { FiltrosProps } from '../components/ui/FilterRail';
 import { EmptyState } from '../components/ui/EmptyState';
 import { SectionHeader } from '../components/ui/SectionHeader';
 import { Tag } from 'lucide-react';
@@ -82,7 +83,7 @@ function ColumnataPorTandas({
 
   return (
     <>
-      <Colonnade sneakers={pares.slice(0, visibles)} lineaUnica={lineaUnica} />
+      <Colonnade sneakers={pares.slice(0, visibles)} lineaUnica={lineaUnica} conLateral />
       {quedan > 0 && (
         /* Sin anclaje de desplazamiento aquí ni en el pie (`Footer`): si el
            navegador se anclara a ellos, al crecer la lista los mantendría en
@@ -151,6 +152,9 @@ export function CatalogPage({
     availableSizes,
     priceBounds,
     activeFilterCount,
+    conteos,
+    lineaTieneVariosEstados,
+    lineaTieneVariosPrecios,
   } = useCatalogFilters(sneakers, seed, vistaGuardada?.filtros);
 
   const filtrosRef = useRef<FilterState>(filters);
@@ -227,7 +231,7 @@ export function CatalogPage({
       ...(pideGrupo
         ? { brandGroup: marcasDelGrupo }
         : brandParam || limpiaMarca
-          ? { brand: marcaNormalizada, brandGroup: [] }
+          ? { brands: marcaNormalizada ? [marcaNormalizada] : [], brandGroup: [] }
           : {}),
     });
     setSearchParams({}, { replace: true });
@@ -246,12 +250,27 @@ export function CatalogPage({
     ? sneakers.filter((s) => s.category === category).length
     : sneakers.length;
 
+  const propsFiltros: FiltrosProps = {
+    filters,
+    onChange: updateFilters,
+    onReset: resetFilters,
+    brands: availableBrands,
+    sizes: availableSizes,
+    resultCount: results.length,
+    priceBounds,
+    activeCount: activeFilterCount,
+    conteos,
+    lockCategory: Boolean(category),
+    mostrarPrecio: lineaTieneVariosPrecios,
+    mostrarEstado: lineaTieneVariosEstados,
+  };
+
   const pares = (n: number) => `${n} ${n === 1 ? 'par' : 'pares'}`;
   const enLaLinea = category ? `la línea ${title}` : 'todo el catálogo';
 
   /* Con una marca filtrada el encabezado lo dice, para que ver 37 pares donde
      antes había 497 no parezca que se perdió medio catálogo. */
-  const marcaActiva = filters.brand;
+  const marcaActiva = filters.brands.length === 1 ? filters.brands[0] : '';
   const grupoActivo = filters.brandGroup.length > 0;
 
   /* Quién está dentro del grupo, para el renglón bajo el título. Ver quince
@@ -331,35 +350,34 @@ export function CatalogPage({
         )}
       </section>
 
-      <FilterRail
-        filters={filters}
-        onChange={updateFilters}
-        onReset={resetFilters}
-        brands={availableBrands}
-        sizes={availableSizes}
-        resultCount={results.length}
-        totalCount={scopedTotal}
-        priceBounds={priceBounds}
-        activeCount={activeFilterCount}
-        lockCategory={Boolean(category)}
-      />
+      <FilterRail {...propsFiltros} />
 
-      <section className="max-w-[1400px] mx-auto px-5 lg:px-8 py-10">
-        {results.length > 0 ? (
-          <>
-            <p className="text-rotulo uppercase tracking-[0.22em] text-terciario mb-5 tabular-nums">
-              {results.length} {results.length === 1 ? 'par' : 'pares'}
-            </p>
-            <ColumnataPorTandas
-              pares={results}
-              lineaUnica={Boolean(category)}
-              inicial={vistaGuardada?.visibles}
-              visiblesRef={visiblesRef}
-            />
-          </>
-        ) : (
-          <EmptyState query={filters.searchQuery} onReset={resetFilters} />
-        )}
+      {/* En escritorio los filtros quedan siempre a la vista, a la izquierda.
+          En el celular viven en la hoja que abre el botón de abajo. */}
+      <section className="max-w-[1400px] mx-auto px-5 lg:px-8 py-10 lg:grid lg:grid-cols-[260px_minmax(0,1fr)] lg:gap-10">
+        <aside
+          aria-label="Filtros"
+          className="hidden lg:block self-start sticky top-[148px] max-h-[calc(100dvh-168px)] overflow-y-auto overscroll-contain no-scrollbar pb-6"
+        >
+          <PanelFiltros {...propsFiltros} variante="lateral" />
+        </aside>
+        <div>
+          {results.length > 0 ? (
+            <>
+              <p className="text-rotulo uppercase tracking-[0.22em] text-terciario mb-5 tabular-nums">
+                {results.length} {results.length === 1 ? 'par' : 'pares'}
+              </p>
+              <ColumnataPorTandas
+                pares={results}
+                lineaUnica={Boolean(category)}
+                inicial={vistaGuardada?.visibles}
+                visiblesRef={visiblesRef}
+              />
+            </>
+          ) : (
+            <EmptyState query={filters.searchQuery} onReset={resetFilters} />
+          )}
+        </div>
       </section>
     </>
   );

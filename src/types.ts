@@ -192,7 +192,8 @@ export interface FilterState {
   searchQuery: string;
   category: 'all' | SneakerCategory;
   gender: 'all' | SneakerGender;
-  brand: string;
+  /** Marcas marcadas en el filtro. Vacío significa todas. */
+  brands: string[];
   /**
    * Filtro por conjunto de marcas, para "Otras marcas" del menú.
    *
@@ -202,7 +203,8 @@ export interface FilterState {
    * centinela ahí dentro chocaría con ella. Vacío significa sin filtro de grupo.
    */
   brandGroup: string[];
-  size: string;
+  /** Tallas marcadas. Vacío significa cualquiera; un par entra si tiene alguna. */
+  sizes: string[];
   status: 'all' | SneakerStatus;
   minPrice: number;
   maxPrice: number;
@@ -213,9 +215,9 @@ export const DEFAULT_FILTERS: FilterState = {
   searchQuery: '',
   category: 'all',
   gender: 'all',
-  brand: '',
+  brands: [],
   brandGroup: [],
-  size: '',
+  sizes: [],
   status: 'all',
   minPrice: 0,
   maxPrice: 3_000_000,
