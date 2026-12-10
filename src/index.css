@@ -205,6 +205,79 @@
     color: var(--color-obsidian);
   }
 
+  /* ── Filtros del catálogo ─────────────────────────────────
+     Cuadros de talla, segmentos y el botón fijo de abajo. La respuesta al
+     dedo va en `:active`, que se ve al apoyar y no al soltar. */
+  .talla-boton {
+    display: grid;
+    place-items: center;
+    border-radius: 1rem;
+    border: 1px solid rgb(255 255 255 / 0.16);
+    color: var(--color-secundario);
+    font-weight: 700;
+    transition:
+      transform 120ms var(--ease-out),
+      background-color 120ms,
+      color 120ms;
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .talla-boton:hover:not(:disabled) {
+    color: var(--color-marble);
+    border-color: var(--color-silver);
+  }
+  .talla-boton:active:not(:disabled) {
+    transform: scale(0.94);
+  }
+  .talla-boton:disabled {
+    opacity: 0.3;
+    text-decoration: line-through;
+    cursor: not-allowed;
+  }
+  .talla-on,
+  .talla-on:hover:not(:disabled) {
+    background: var(--color-marble);
+    border-color: var(--color-marble);
+    color: var(--color-obsidian);
+  }
+  .segmento,
+  .dock-boton {
+    transition:
+      transform 120ms var(--ease-out),
+      background-color 120ms;
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .segmento:active {
+    transform: scale(0.96);
+  }
+  .dock-boton {
+    font-size: 0.8125rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .dock-boton:active {
+    background: rgb(0 0 0 / 0.08);
+  }
+  .hoja {
+    animation: hoja-sube 260ms var(--ease-out);
+    transition: transform 220ms var(--ease-out);
+  }
+  @keyframes hoja-sube {
+    from {
+      transform: translateY(100%);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hoja {
+      animation: none;
+      transition: none;
+    }
+  }
+
   /* ── Campo de texto en píldora (buscadores) ─────────────── */
   .campo {
     border-radius: 9999px;

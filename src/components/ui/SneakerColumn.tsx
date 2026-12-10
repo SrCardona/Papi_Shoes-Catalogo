@@ -265,12 +265,20 @@ export function SneakerColumn({
 export function Colonnade({
   sneakers,
   lineaUnica = false,
+  conLateral = false,
 }: {
   sneakers: Sneaker[];
   lineaUnica?: boolean;
+  /** Con la columna de filtros al lado queda menos ancho: una columna menos. */
+  conLateral?: boolean;
 }) {
   return (
-    <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 lg:gap-6">
+    <div
+      className={cx(
+        'grid grid-cols-2 gap-4 lg:gap-6',
+        conLateral ? 'lg:grid-cols-2 xl:grid-cols-3' : 'lg:grid-cols-3 xl:grid-cols-4',
+      )}
+    >
       {sneakers.map((sneaker, i) => (
         <SneakerColumn
           key={sneaker.id}

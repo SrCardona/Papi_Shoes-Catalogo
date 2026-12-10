@@ -1,5 +1,5 @@
 import { useCallback, useDeferredValue, useMemo, useState } from 'react';
-import type { FilterState, Sneaker } from '../types';
+import type { FilterState, Sneaker, SneakerGender } from '../types';
 import { DEFAULT_FILTERS } from '../types';
 import { conPrecioVigente } from '../lib/temporada';
 
@@ -18,8 +18,11 @@ export function useCatalogFilters(
      en Black Friday, "menor precio" y el filtro de presupuesto tienen que ver
      los 164.900 que muestra la tarjeta, no el precio de lista. */
   const sneakers = useMemo(() => base.map(conPrecioVigente), [base]);
-  const [filters, setFilters] = useState<FilterState>(
-    () => inicial ?? { ...DEFAULT_FILTERS, ...seed },
+  /* Una vista guardada antes de que las tallas y las marcas fueran de varias
+     a la vez trae `size` y `brand` sueltos: se mezcla con los valores por
+     defecto para que los campos nuevos existan y los viejos se ignoren. */
+  const [filters, setFilters] = useState<FilterState>(() =>
+    inicial ? sanear({ ...DEFAULT_FILTERS, ...seed, ...inicial }) : { ...DEFAULT_FILTERS, ...seed },
   );
 
   /* La marca suelta y el grupo "Otras marcas" se excluyen, y la regla vive solo
@@ -29,8 +32,8 @@ export function useCatalogFilters(
   const updateFilters = useCallback((patch: Partial<FilterState>) => {
     setFilters((prev) => {
       const next = { ...prev, ...patch };
-      if (patch.brand) next.brandGroup = [];
-      if (patch.brandGroup?.length) next.brand = '';
+      if (patch.brands?.length) next.brandGroup = [];
+      if (patch.brandGroup?.length) next.brands = [];
       return next;
     });
   }, []);
@@ -108,37 +111,66 @@ export function useCatalogFilters(
     [sneakers],
   );
 
-  const results = useMemo(() => {
-    const query = consulta.trim().toLowerCase();
-
-    const matched = sneakers.filter((s) => {
+  /* Cada grupo del panel cuenta sus opciones sin aplicarse a sí mismo: con la
+     talla 38 marcada, el 39 tiene que decir cuántos pares sumaría, no cero. */
+  const pasa = useCallback(
+    (s: Sneaker, sin?: 'talla' | 'marca' | 'horma') => {
+      const query = consulta.trim().toLowerCase();
       if (filters.category !== 'all' && s.category !== filters.category) return false;
-      /* Un par unisex le sirve a los dos: entra en Dama y en Hombre. "Unisex"
-         muestra solo esos. Un par sin horma anotada cuenta como unisex. */
-      if (filters.gender !== 'all') {
-        const horma = s.gender ?? 'unisex';
-        if (filters.gender === 'unisex' ? horma !== 'unisex' : horma !== filters.gender && horma !== 'unisex')
+      if (sin !== 'horma' && !cabeEnHorma(s, filters.gender)) return false;
+      if (sin !== 'marca') {
+        const marca = s.brand.toLowerCase();
+        if (filters.brands.length && !filters.brands.some((b) => b.toLowerCase() === marca))
+          return false;
+        if (
+          filters.brandGroup.length &&
+          !filters.brandGroup.some((b) => b.toLowerCase() === marca)
+        )
           return false;
       }
-      if (filters.brand && s.brand.toLowerCase() !== filters.brand.toLowerCase())
-        return false;
+      if (filters.status !== 'all' && s.status !== filters.status) return false;
       if (
-        filters.brandGroup.length &&
-        !filters.brandGroup.some((b) => b.toLowerCase() === s.brand.toLowerCase())
+        sin !== 'talla' &&
+        filters.sizes.length &&
+        !s.sizes?.some((sz) => filters.sizes.includes(String(sz)))
       )
         return false;
-      if (filters.status !== 'all' && s.status !== filters.status) return false;
-
-      if (filters.size && !s.sizes?.some((sz) => String(sz) === String(filters.size)))
-        return false;
-
-      // Filtro de precio — antes declarado pero nunca aplicado.
       if (s.price < filters.minPrice || s.price > filters.maxPrice) return false;
-
       if (query && !textoDe.get(s.id)?.includes(query)) return false;
-
       return true;
-    });
+    },
+    [
+      consulta,
+      textoDe,
+      filters.category,
+      filters.gender,
+      filters.brands,
+      filters.brandGroup,
+      filters.status,
+      filters.sizes,
+      filters.minPrice,
+      filters.maxPrice,
+    ],
+  );
+
+  const conteos = useMemo(() => {
+    const porTalla = new Map<string, number>();
+    const porMarca = new Map<string, number>();
+    const porHorma = { mujer: 0, hombre: 0, unisex: 0 } as Record<SneakerGender, number>;
+    for (const s of sneakers) {
+      if (pasa(s, 'talla'))
+        for (const t of new Set((s.sizes ?? []).map(String)))
+          porTalla.set(t, (porTalla.get(t) ?? 0) + 1);
+      if (pasa(s, 'marca')) porMarca.set(s.brand, (porMarca.get(s.brand) ?? 0) + 1);
+      if (pasa(s, 'horma'))
+        for (const h of ['mujer', 'hombre', 'unisex'] as const)
+          if (cabeEnHorma(s, h)) porHorma[h]++;
+    }
+    return { porTalla, porMarca, porHorma };
+  }, [sneakers, pasa]);
+
+  const results = useMemo(() => {
+    const matched = sneakers.filter((s) => pasa(s));
 
     const byNewest = (a: Sneaker, b: Sneaker) =>
       new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime();
@@ -163,28 +195,15 @@ export function useCatalogFilters(
           return byNewest(a, b);
         });
     }
-    // `filters.searchQuery` queda fuera a propósito: el filtro usa `consulta`.
-  }, [
-    sneakers,
-    textoDe,
-    consulta,
-    filters.category,
-    filters.gender,
-    filters.brand,
-    filters.brandGroup,
-    filters.status,
-    filters.size,
-    filters.minPrice,
-    filters.maxPrice,
-    filters.sortBy,
-  ]);
+  }, [sneakers, pasa, filters.sortBy]);
 
   const activeFilterCount = useMemo(() => {
+    /* La búsqueda no cuenta: se ve escrita en su campo. Cada talla y cada marca
+       cuentan por separado, igual que las pastillas que se pueden quitar. */
     let n = 0;
-    if (filters.searchQuery.trim()) n++;
-    if (filters.brand) n++;
+    n += filters.brands.length;
     if (filters.brandGroup.length) n++;
-    if (filters.size) n++;
+    n += filters.sizes.length;
     if (filters.gender !== 'all') n++;
     if (filters.status !== 'all') n++;
     if (filters.minPrice > priceBounds.min || filters.maxPrice < priceBounds.max)
@@ -201,5 +220,21 @@ export function useCatalogFilters(
     availableSizes,
     priceBounds,
     activeFilterCount,
+    conteos,
+    lineaTieneVariosEstados: new Set(enLinea.map((s) => s.status)).size > 1,
+    lineaTieneVariosPrecios: new Set(enLinea.map((s) => s.price)).size > 3,
   };
+}
+
+/* Un par unisex le sirve a los dos: entra en Dama y en Hombre. "Unisex"
+   muestra solo esos. Un par sin horma anotada cuenta como unisex. */
+function cabeEnHorma(s: Sneaker, horma: FilterState['gender']) {
+  if (horma === 'all') return true;
+  const suya = s.gender ?? 'unisex';
+  return horma === 'unisex' ? suya === 'unisex' : suya === horma || suya === 'unisex';
+}
+
+function sanear(f: FilterState): FilterState {
+  const lista = (v: unknown) => (Array.isArray(v) ? v.map(String) : []);
+  return { ...f, brands: lista(f.brands), sizes: lista(f.sizes), brandGroup: lista(f.brandGroup) };
 }
