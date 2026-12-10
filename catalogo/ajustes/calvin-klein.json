@@ -163,5 +163,15 @@
     "name": "Sandalias Calvin Klein Wiston Slide",
     "colorway": "Black",
     "description": "Sandalia de la línea Wiston en negro, con el logo en relieve sobre la tira."
+  },
+  "calvin-klein-brown-monogram": {
+    "name": "Calvin Klein Brown Monogram",
+    "colorway": "Brown Monogram",
+    "sizes": "37-44"
+  },
+  "calvin-klein-black-monogram": {
+    "name": "Calvin Klein Black Monogram",
+    "colorway": "Black Monogram",
+    "sizes": "37-44"
   }
 }
