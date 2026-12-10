@@ -2418,5 +2418,35 @@
     "name": "Nike P-6000",
     "colorway": "Grey / Orange",
     "sizes": "36-44"
+  },
+  "nike-air-force-1-low-denim-gum": {
+    "name": "Nike Air Force 1 Low",
+    "colorway": "Denim / Gum",
+    "sizes": "40-44"
+  },
+  "nike-air-max-90-yellow-black": {
+    "name": "Nike Air Max 90",
+    "colorway": "Yellow / Black",
+    "sizes": "40-44"
+  },
+  "nike-v2k-run-metallic-silver-olive": {
+    "name": "Nike V2K Run",
+    "colorway": "Metallic Silver / Olive",
+    "sizes": "36-39"
+  },
+  "nike-initiator-white-grey-royal-blue": {
+    "name": "Nike Initiator",
+    "colorway": "White / Grey / Royal Blue",
+    "sizes": "40-44"
+  },
+  "nike-shox-r4-white-metallic-silver-blue": {
+    "name": "Nike Shox R4",
+    "colorway": "White / Metallic Silver / Blue",
+    "sizes": "40-44"
+  },
+  "nike-shox-r4-white-black-orange": {
+    "name": "Nike Shox R4",
+    "colorway": "White / Black / Orange",
+    "sizes": "40-44"
   }
 }

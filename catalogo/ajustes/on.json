@@ -98,5 +98,45 @@
     "name": "On Cloudrunner 2",
     "colorway": "White / Black / Mint",
     "sizes": "40-44"
+  },
+  "on-cloudrunner-2-glacier-grey": {
+    "name": "On Cloudrunner 2",
+    "colorway": "Glacier / Grey",
+    "sizes": "37-44"
+  },
+  "on-running-white-grey": {
+    "name": "On Running White / Grey",
+    "colorway": "White / Grey",
+    "sizes": "37-44"
+  },
+  "on-running-grey-navy": {
+    "name": "On Running Grey / Navy",
+    "colorway": "Grey / Navy",
+    "sizes": "37-44"
+  },
+  "on-running-grey-black-orange": {
+    "name": "On Running Grey / Black / Orange",
+    "colorway": "Grey / Black / Orange",
+    "sizes": "37-44"
+  },
+  "on-running-grey-lime": {
+    "name": "On Running Grey / Lime",
+    "colorway": "Grey / Lime",
+    "sizes": "37-44"
+  },
+  "on-running-triple-grey": {
+    "name": "On Running Triple Grey",
+    "colorway": "Triple Grey",
+    "sizes": "37-44"
+  },
+  "on-running-trail-light-blue-white": {
+    "name": "On Running Trail Light Blue / White",
+    "colorway": "Light Blue / White",
+    "sizes": "37-44"
+  },
+  "on-running-trail-white-grey": {
+    "name": "On Running Trail White / Grey",
+    "colorway": "White / Grey",
+    "sizes": "37-44"
   }
 }

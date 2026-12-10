@@ -188,5 +188,15 @@
     "name": "Louis Vuitton Trainer",
     "colorway": "Black / Grey",
     "sizes": "40-44"
+  },
+  "louis-vuitton-lv-skate-black-white-gum": {
+    "name": "Louis Vuitton LV Skate",
+    "colorway": "Black / White / Gum",
+    "sizes": "37-44"
+  },
+  "louis-vuitton-trainer-grey-denim-monogram-white": {
+    "name": "Louis Vuitton Trainer",
+    "colorway": "Grey Denim Monogram / White",
+    "sizes": "40-44"
   }
 }

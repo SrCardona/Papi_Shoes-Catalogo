@@ -392,7 +392,7 @@ const BLOQUE_1: Sneaker[] = [
       44
     ],
     "status": "disponible",
-    "isFeatured": true,
+    "isFeatured": false,
     "isNewArrival": true,
     "isOriginalCertified": false,
     "description": "",
@@ -466,7 +466,7 @@ const BLOQUE_1: Sneaker[] = [
       44
     ],
     "status": "disponible",
-    "isFeatured": true,
+    "isFeatured": false,
     "isNewArrival": true,
     "isOriginalCertified": false,
     "description": "",
@@ -501,7 +501,7 @@ const BLOQUE_1: Sneaker[] = [
       42
     ],
     "status": "disponible",
-    "isFeatured": true,
+    "isFeatured": false,
     "isNewArrival": true,
     "isOriginalCertified": false,
     "description": "",
@@ -2693,7 +2693,8 @@ const BLOQUE_1: Sneaker[] = [
     "price": 179900,
     "originalPrice": 219900,
     "images": [
-      "/catalogo/sneakers/adidas/mujer/adidas-glow-grey-white-copper.jpg"
+      "/catalogo/sneakers/adidas/mujer/adidas-glow-grey-white-copper.jpg",
+      "/catalogo/sneakers/adidas/mujer/adidas-glow-grey-white-copper_2.jpg"
     ],
     "sizes": [
       36,
@@ -2729,7 +2730,8 @@ const BLOQUE_1: Sneaker[] = [
     "price": 179900,
     "originalPrice": 219900,
     "images": [
-      "/catalogo/sneakers/adidas/mujer/adidas-glow-white-blue.jpg"
+      "/catalogo/sneakers/adidas/mujer/adidas-glow-white-blue.jpg",
+      "/catalogo/sneakers/adidas/mujer/adidas-glow-white-blue_2.jpg"
     ],
     "sizes": [
       36,
@@ -8879,7 +8881,7 @@ const BLOQUE_1: Sneaker[] = [
       39
     ],
     "status": "disponible",
-    "isFeatured": true,
+    "isFeatured": false,
     "isNewArrival": true,
     "isOriginalCertified": false,
     "description": "",
@@ -8915,7 +8917,7 @@ const BLOQUE_1: Sneaker[] = [
       39
     ],
     "status": "disponible",
-    "isFeatured": true,
+    "isFeatured": false,
     "isNewArrival": true,
     "isOriginalCertified": false,
     "description": "",
@@ -8987,7 +8989,7 @@ const BLOQUE_1: Sneaker[] = [
       39
     ],
     "status": "disponible",
-    "isFeatured": true,
+    "isFeatured": false,
     "isNewArrival": true,
     "isOriginalCertified": false,
     "description": "",
@@ -12404,7 +12406,8 @@ const BLOQUE_2: Sneaker[] = [
       "/catalogo/sneakers/jordan/jordan-4-retro-black-cat_3.jpg",
       "/catalogo/sneakers/jordan/jordan-4-retro-black-cat_4.jpg",
       "/catalogo/sneakers/jordan/jordan-4-retro-black-cat_5.jpg",
-      "/catalogo/sneakers/jordan/jordan-4-retro-black-cat_6.jpg"
+      "/catalogo/sneakers/jordan/jordan-4-retro-black-cat_6.jpg",
+      "/catalogo/sneakers/jordan/jordan-4-retro-black-cat_7.jpg"
     ],
     "sizes": [
       37,
@@ -13581,7 +13584,7 @@ const BLOQUE_2: Sneaker[] = [
       44
     ],
     "status": "disponible",
-    "isFeatured": true,
+    "isFeatured": false,
     "isNewArrival": true,
     "isOriginalCertified": false,
     "description": "",
@@ -13618,7 +13621,7 @@ const BLOQUE_2: Sneaker[] = [
       44
     ],
     "status": "disponible",
-    "isFeatured": true,
+    "isFeatured": false,
     "isNewArrival": true,
     "isOriginalCertified": false,
     "description": "",
@@ -15544,6 +15547,86 @@ const BLOQUE_2: Sneaker[] = [
     "updatedAt": "2026-08-14T15:26:27.178Z"
   },
   {
+    "id": "sneaker-calvin-klein-black-monogram",
+    "name": "Calvin Klein Black Monogram",
+    "brand": "Calvin Klein",
+    "model": "Calvin Klein Black Monogram",
+    "sku": "PAPI-2070",
+    "category": "general",
+    "gender": "unisex",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/calvin-klein/calvin-klein-black-monogram.jpg"
+    ],
+    "sizes": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": true,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Black Monogram",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
+    "id": "sneaker-calvin-klein-brown-monogram",
+    "name": "Calvin Klein Brown Monogram",
+    "brand": "Calvin Klein",
+    "model": "Calvin Klein Brown Monogram",
+    "sku": "PAPI-5559",
+    "category": "general",
+    "gender": "unisex",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/calvin-klein/calvin-klein-brown-monogram.jpg"
+    ],
+    "sizes": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": true,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Brown Monogram",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
     "id": "sneaker-calvin-klein-caden",
     "name": "Calvin Klein Caden",
     "brand": "Calvin Klein",
@@ -17178,6 +17261,80 @@ const BLOQUE_2: Sneaker[] = [
     "inquiriesCount": 0,
     "createdAt": "2026-11-06T20:24:02.169Z",
     "updatedAt": "2026-11-06T20:24:02.169Z"
+  },
+  {
+    "id": "sneaker-coach-runner-black-white",
+    "name": "Coach Runner Black / White",
+    "brand": "Otras",
+    "model": "Coach Runner Black / White",
+    "sku": "PAPI-3391",
+    "category": "general",
+    "gender": "hombre",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/otras/hombre/coach-runner-black-white.jpg"
+    ],
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": true,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Black / White",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
+    "id": "sneaker-coach-runner-navy-cream",
+    "name": "Coach Runner Navy / Cream",
+    "brand": "Otras",
+    "model": "Coach Runner Navy / Cream",
+    "sku": "PAPI-8154",
+    "category": "general",
+    "gender": "hombre",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/otras/hombre/coach-runner-navy-cream.jpg"
+    ],
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": true,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Navy / Cream",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
   },
   {
     "id": "sneaker-coach-signature-blanco",
@@ -18872,6 +19029,78 @@ const BLOQUE_2: Sneaker[] = [
     "inquiriesCount": 0,
     "createdAt": "2026-11-06T20:24:02.169Z",
     "updatedAt": "2026-11-06T20:24:02.169Z"
+  },
+  {
+    "id": "sneaker-golden-goose-super-star-white-black",
+    "name": "Golden Goose Super-Star",
+    "brand": "Otras",
+    "model": "Golden Goose Super-Star",
+    "sku": "PAPI-1903",
+    "category": "general",
+    "gender": "mujer",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/otras/mujer/golden-goose-super-star-white-black.jpg"
+    ],
+    "sizes": [
+      36,
+      37,
+      38,
+      39
+    ],
+    "status": "disponible",
+    "isFeatured": true,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "White / Black",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
+    "id": "sneaker-golden-goose-super-star-white-gold-glitter",
+    "name": "Golden Goose Super-Star",
+    "brand": "Otras",
+    "model": "Golden Goose Super-Star",
+    "sku": "PAPI-7170",
+    "category": "general",
+    "gender": "mujer",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/otras/mujer/golden-goose-super-star-white-gold-glitter.jpg"
+    ],
+    "sizes": [
+      36,
+      37,
+      38,
+      39
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "White / Gold Glitter",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
   },
   {
     "id": "sneaker-gucci-platform",
@@ -22289,6 +22518,46 @@ const BLOQUE_2: Sneaker[] = [
     "updatedAt": "2026-11-06T15:49:41.529Z"
   },
   {
+    "id": "sneaker-jordan-3-retro-black-cement-grey-sail",
+    "name": "Jordan 3 Retro",
+    "brand": "Jordan",
+    "model": "Jordan 3 Retro",
+    "sku": "PAPI-1127",
+    "category": "general",
+    "gender": "unisex",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/jordan/jordan-3-retro-black-cement-grey-sail.jpg"
+    ],
+    "sizes": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": true,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Black / Cement Grey / Sail",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
     "id": "sneaker-jordan-3-retro-negro-floral",
     "name": "Jordan 3 Retro",
     "brand": "Jordan",
@@ -22809,7 +23078,10 @@ const BLOQUE_2: Sneaker[] = [
     "inquiriesCount": 0,
     "createdAt": "2026-11-06T14:58:00.796Z",
     "updatedAt": "2026-11-06T14:58:00.796Z"
-  },
+  }
+];
+
+const BLOQUE_3: Sneaker[] = [
   {
     "id": "sneaker-jordan-4-retro-black-white",
     "name": "Jordan 4 Retro",
@@ -23078,10 +23350,7 @@ const BLOQUE_2: Sneaker[] = [
     "inquiriesCount": 0,
     "createdAt": "2026-11-06T16:57:36.743Z",
     "updatedAt": "2026-11-06T16:57:36.743Z"
-  }
-];
-
-const BLOQUE_3: Sneaker[] = [
+  },
   {
     "id": "sneaker-jordan-4-retro-negro-blanco",
     "name": "Jordan 4 Retro",
@@ -24395,6 +24664,46 @@ const BLOQUE_3: Sneaker[] = [
     "updatedAt": "2026-11-06T16:57:36.743Z"
   },
   {
+    "id": "sneaker-louis-vuitton-lv-skate-black-white-gum",
+    "name": "Louis Vuitton LV Skate",
+    "brand": "Louis Vuitton",
+    "model": "Louis Vuitton LV Skate",
+    "sku": "PAPI-4892",
+    "category": "general",
+    "gender": "unisex",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/louis-vuitton/louis-vuitton-lv-skate-black-white-gum.jpg"
+    ],
+    "sizes": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": true,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Black / White / Gum",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
     "id": "sneaker-louis-vuitton-skate-blanco-negro",
     "name": "Louis Vuitton LV Skate",
     "brand": "Louis Vuitton",
@@ -25372,6 +25681,43 @@ const BLOQUE_3: Sneaker[] = [
     "inquiriesCount": 0,
     "createdAt": "2026-09-03T16:52:11.995Z",
     "updatedAt": "2026-09-03T16:52:11.995Z"
+  },
+  {
+    "id": "sneaker-louis-vuitton-trainer-grey-denim-monogram-white",
+    "name": "Louis Vuitton Trainer",
+    "brand": "Louis Vuitton",
+    "model": "Louis Vuitton Trainer",
+    "sku": "PAPI-2970",
+    "category": "general",
+    "gender": "hombre",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/louis-vuitton/hombre/louis-vuitton-trainer-grey-denim-monogram-white.jpg"
+    ],
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": true,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Grey Denim Monogram / White",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
   },
   {
     "id": "sneaker-louis-vuitton-trainer-light-blue-navy",
@@ -30471,6 +30817,43 @@ const BLOQUE_3: Sneaker[] = [
     "updatedAt": "2026-11-06T14:58:00.796Z"
   },
   {
+    "id": "sneaker-nike-air-force-1-low-denim-gum",
+    "name": "Nike Air Force 1 Low",
+    "brand": "Nike",
+    "model": "Nike Air Force 1 Low",
+    "sku": "PAPI-4918",
+    "category": "general",
+    "gender": "hombre",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/nike/hombre/nike-air-force-1-low-denim-gum.jpg"
+    ],
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Denim / Gum",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
     "id": "sneaker-nike-air-force-1-naranja-metalico",
     "name": "Nike Air Force 1 Low",
     "brand": "Nike",
@@ -32611,6 +32994,43 @@ const BLOQUE_3: Sneaker[] = [
     "updatedAt": "2026-11-06T16:57:36.743Z"
   },
   {
+    "id": "sneaker-nike-air-max-90-yellow-black",
+    "name": "Nike Air Max 90",
+    "brand": "Nike",
+    "model": "Nike Air Max 90",
+    "sku": "PAPI-9390",
+    "category": "general",
+    "gender": "hombre",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/nike/hombre/nike-air-max-90-yellow-black.jpg"
+    ],
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Yellow / Black",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
     "id": "sneaker-nike-air-max-90-wheat-tan",
     "name": "Nike Air Max 90",
     "brand": "Nike",
@@ -34158,7 +34578,10 @@ const BLOQUE_3: Sneaker[] = [
     "inquiriesCount": 0,
     "createdAt": "2026-08-14T15:26:27.178Z",
     "updatedAt": "2026-08-14T15:26:27.178Z"
-  },
+  }
+];
+
+const BLOQUE_4: Sneaker[] = [
   {
     "id": "sneaker-nike-air-max-dn-se-triple-negro",
     "name": "Nike Air Max DN SE",
@@ -34593,10 +35016,7 @@ const BLOQUE_3: Sneaker[] = [
     "inquiriesCount": 0,
     "createdAt": "2026-11-06T16:57:36.743Z",
     "updatedAt": "2026-11-06T16:57:36.743Z"
-  }
-];
-
-const BLOQUE_4: Sneaker[] = [
+  },
   {
     "id": "sneaker-nike-air-max-intrlk-negro-blanco",
     "name": "Nike Air Max INTRLK",
@@ -40906,6 +41326,43 @@ const BLOQUE_4: Sneaker[] = [
     "updatedAt": "2026-10-27T23:26:23.631Z"
   },
   {
+    "id": "sneaker-nike-initiator-white-grey-royal-blue",
+    "name": "Nike Initiator",
+    "brand": "Nike",
+    "model": "Nike Initiator",
+    "sku": "PAPI-8374",
+    "category": "general",
+    "gender": "hombre",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/nike/hombre/nike-initiator-white-grey-royal-blue.jpg"
+    ],
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "White / Grey / Royal Blue",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
     "id": "sneaker-nike-initiator-blanco-cafe",
     "name": "Nike Initiator",
     "brand": "Nike",
@@ -40918,7 +41375,8 @@ const BLOQUE_4: Sneaker[] = [
     "images": [
       "/catalogo/sneakers/nike/mujer/nike-initiator-blanco-cafe.jpg",
       "/catalogo/sneakers/nike/mujer/nike-initiator-blanco-cafe_2.jpg",
-      "/catalogo/sneakers/nike/mujer/nike-initiator-blanco-cafe_3.jpg"
+      "/catalogo/sneakers/nike/mujer/nike-initiator-blanco-cafe_3.jpg",
+      "/catalogo/sneakers/nike/mujer/nike-initiator-blanco-cafe_4.jpg"
     ],
     "sizes": [
       36,
@@ -45595,7 +46053,10 @@ const BLOQUE_4: Sneaker[] = [
     "inquiriesCount": 0,
     "createdAt": "2026-11-25T17:44:06.053Z",
     "updatedAt": "2026-11-25T17:44:06.053Z"
-  },
+  }
+];
+
+const BLOQUE_5: Sneaker[] = [
   {
     "id": "sneaker-nike-sb-malor-white-grey-green",
     "name": "Nike SB Malor",
@@ -45876,7 +46337,8 @@ const BLOQUE_4: Sneaker[] = [
     "originalPrice": 209900,
     "images": [
       "/catalogo/sneakers/nike/hombre/nike-shox-r4-plata-azul.jpg",
-      "/catalogo/sneakers/nike/hombre/nike-shox-r4-plata-azul_2.jpg"
+      "/catalogo/sneakers/nike/hombre/nike-shox-r4-plata-azul_2.jpg",
+      "/catalogo/sneakers/nike/hombre/nike-shox-r4-plata-azul_3.jpg"
     ],
     "sizes": [
       40,
@@ -45913,7 +46375,8 @@ const BLOQUE_4: Sneaker[] = [
     "price": 179900,
     "originalPrice": 209900,
     "images": [
-      "/catalogo/sneakers/nike/hombre/nike-shox-r4-rojo-negro.jpg"
+      "/catalogo/sneakers/nike/hombre/nike-shox-r4-rojo-negro.jpg",
+      "/catalogo/sneakers/nike/hombre/nike-shox-r4-rojo-negro_2.jpg"
     ],
     "sizes": [
       40,
@@ -45940,6 +46403,80 @@ const BLOQUE_4: Sneaker[] = [
     "updatedAt": "2026-11-06T20:24:02.169Z"
   },
   {
+    "id": "sneaker-nike-shox-r4-white-black-orange",
+    "name": "Nike Shox R4",
+    "brand": "Nike",
+    "model": "Nike Shox R4",
+    "sku": "PAPI-4144",
+    "category": "general",
+    "gender": "hombre",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/nike/hombre/nike-shox-r4-white-black-orange.jpg"
+    ],
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "White / Black / Orange",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
+    "id": "sneaker-nike-shox-r4-white-metallic-silver-blue",
+    "name": "Nike Shox R4",
+    "brand": "Nike",
+    "model": "Nike Shox R4",
+    "sku": "PAPI-1174",
+    "category": "general",
+    "gender": "hombre",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/nike/hombre/nike-shox-r4-white-metallic-silver-blue.jpg"
+    ],
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "White / Metallic Silver / Blue",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
     "id": "sneaker-nike-shox-r4-black-metallic-silver-red",
     "name": "Nike Shox R4",
     "brand": "Nike",
@@ -45950,7 +46487,8 @@ const BLOQUE_4: Sneaker[] = [
     "price": 179900,
     "originalPrice": 219900,
     "images": [
-      "/catalogo/sneakers/nike/mujer/nike-shox-r4-black-metallic-silver-red.jpg"
+      "/catalogo/sneakers/nike/mujer/nike-shox-r4-black-metallic-silver-red.jpg",
+      "/catalogo/sneakers/nike/mujer/nike-shox-r4-black-metallic-silver-red_2.jpg"
     ],
     "sizes": [
       36,
@@ -46046,10 +46584,7 @@ const BLOQUE_4: Sneaker[] = [
     "inquiriesCount": 0,
     "createdAt": "2026-11-06T14:58:00.796Z",
     "updatedAt": "2026-11-06T14:58:00.796Z"
-  }
-];
-
-const BLOQUE_5: Sneaker[] = [
+  },
   {
     "id": "sneaker-nike-shox-r4-rosado-plata",
     "name": "Nike Shox R4",
@@ -46666,7 +47201,8 @@ const BLOQUE_5: Sneaker[] = [
     "price": 179900,
     "originalPrice": 209900,
     "images": [
-      "/catalogo/sneakers/nike/mujer/nike-v2k-run-hueso.jpg"
+      "/catalogo/sneakers/nike/mujer/nike-v2k-run-hueso.jpg",
+      "/catalogo/sneakers/nike/mujer/nike-v2k-run-hueso_2.jpg"
     ],
     "sizes": [
       36,
@@ -46690,6 +47226,42 @@ const BLOQUE_5: Sneaker[] = [
     "inquiriesCount": 0,
     "createdAt": "2026-11-06T14:58:00.796Z",
     "updatedAt": "2026-11-06T14:58:00.796Z"
+  },
+  {
+    "id": "sneaker-nike-v2k-run-metallic-silver-olive",
+    "name": "Nike V2K Run",
+    "brand": "Nike",
+    "model": "Nike V2K Run",
+    "sku": "PAPI-1679",
+    "category": "general",
+    "gender": "mujer",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/nike/mujer/nike-v2k-run-metallic-silver-olive.jpg"
+    ],
+    "sizes": [
+      36,
+      37,
+      38,
+      39
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Metallic Silver / Olive",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
   },
   {
     "id": "sneaker-nike-v2k-run-negro-blanco",
@@ -48191,6 +48763,80 @@ const BLOQUE_5: Sneaker[] = [
     "updatedAt": "2026-08-25T15:10:14.234Z"
   },
   {
+    "id": "sneaker-off-white-be-right-back-black-white-yellow",
+    "name": "Off-White Be Right Back",
+    "brand": "Otras",
+    "model": "Off-White Be Right Back",
+    "sku": "PAPI-6906",
+    "category": "general",
+    "gender": "hombre",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/otras/hombre/off-white-be-right-back-black-white-yellow.jpg"
+    ],
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Black / White / Yellow",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
+    "id": "sneaker-off-white-be-right-back-silver-navy-lilac",
+    "name": "Off-White Be Right Back",
+    "brand": "Otras",
+    "model": "Off-White Be Right Back",
+    "sku": "PAPI-1680",
+    "category": "general",
+    "gender": "hombre",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/otras/hombre/off-white-be-right-back-silver-navy-lilac.jpg"
+    ],
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Silver / Navy / Lilac",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
     "id": "sneaker-off-white-odsy-1000-negro-gris",
     "name": "Off-White ODSY-1000",
     "brand": "Otras",
@@ -48875,6 +49521,46 @@ const BLOQUE_5: Sneaker[] = [
     "updatedAt": "2026-11-06T13:33:12.682Z"
   },
   {
+    "id": "sneaker-on-cloudrunner-2-glacier-grey",
+    "name": "On Cloudrunner 2",
+    "brand": "On",
+    "model": "On Cloudrunner 2",
+    "sku": "PAPI-1405",
+    "category": "general",
+    "gender": "unisex",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/on/on-cloudrunner-2-glacier-grey.jpg"
+    ],
+    "sizes": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Glacier / Grey",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
     "id": "sneaker-on-cloudrunner-2-lavanda",
     "name": "On Cloudrunner 2",
     "brand": "On",
@@ -48927,7 +49613,8 @@ const BLOQUE_5: Sneaker[] = [
     "originalPrice": 229900,
     "images": [
       "/catalogo/sneakers/on/on-cloudrunner-2-negro-blanco.jpg",
-      "/catalogo/sneakers/on/on-cloudrunner-2-negro-blanco_2.jpg"
+      "/catalogo/sneakers/on/on-cloudrunner-2-negro-blanco_2.jpg",
+      "/catalogo/sneakers/on/on-cloudrunner-2-negro-blanco_3.jpg"
     ],
     "sizes": [
       36,
@@ -49138,6 +49825,286 @@ const BLOQUE_5: Sneaker[] = [
     "inquiriesCount": 0,
     "createdAt": "2026-09-08T16:36:16.035Z",
     "updatedAt": "2026-09-08T16:36:16.035Z"
+  },
+  {
+    "id": "sneaker-on-running-grey-black-orange",
+    "name": "On Running Grey / Black / Orange",
+    "brand": "On",
+    "model": "On Running Grey / Black / Orange",
+    "sku": "PAPI-3041",
+    "category": "general",
+    "gender": "unisex",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/on/on-running-grey-black-orange.jpg"
+    ],
+    "sizes": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Grey / Black / Orange",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
+    "id": "sneaker-on-running-grey-lime",
+    "name": "On Running Grey / Lime",
+    "brand": "On",
+    "model": "On Running Grey / Lime",
+    "sku": "PAPI-5542",
+    "category": "general",
+    "gender": "unisex",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/on/on-running-grey-lime.jpg"
+    ],
+    "sizes": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Grey / Lime",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
+    "id": "sneaker-on-running-grey-navy",
+    "name": "On Running Grey / Navy",
+    "brand": "On",
+    "model": "On Running Grey / Navy",
+    "sku": "PAPI-1682",
+    "category": "general",
+    "gender": "unisex",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/on/on-running-grey-navy.jpg"
+    ],
+    "sizes": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Grey / Navy",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
+    "id": "sneaker-on-running-trail-light-blue-white",
+    "name": "On Running Trail Light Blue / White",
+    "brand": "On",
+    "model": "On Running Trail Light Blue / White",
+    "sku": "PAPI-1683",
+    "category": "general",
+    "gender": "unisex",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/on/on-running-trail-light-blue-white.jpg"
+    ],
+    "sizes": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Light Blue / White",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
+    "id": "sneaker-on-running-trail-white-grey",
+    "name": "On Running Trail White / Grey",
+    "brand": "On",
+    "model": "On Running Trail White / Grey",
+    "sku": "PAPI-1175",
+    "category": "general",
+    "gender": "unisex",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/on/on-running-trail-white-grey.jpg"
+    ],
+    "sizes": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "White / Grey",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
+    "id": "sneaker-on-running-triple-grey",
+    "name": "On Running Triple Grey",
+    "brand": "On",
+    "model": "On Running Triple Grey",
+    "sku": "PAPI-9553",
+    "category": "general",
+    "gender": "unisex",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/on/on-running-triple-grey.jpg"
+    ],
+    "sizes": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Triple Grey",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
+    "id": "sneaker-on-running-white-grey",
+    "name": "On Running White / Grey",
+    "brand": "On",
+    "model": "On Running White / Grey",
+    "sku": "PAPI-6519",
+    "category": "general",
+    "gender": "unisex",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/on/on-running-white-grey.jpg"
+    ],
+    "sizes": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "White / Grey",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
   },
   {
     "id": "sneaker-onitsuka-tiger-mexico-66-amarillo-negro",
@@ -51746,6 +52713,43 @@ const BLOQUE_5: Sneaker[] = [
     "updatedAt": "2026-09-17T16:52:34.435Z"
   },
   {
+    "id": "sneaker-puma-suede-xl-bmw-m-motorsport-tan",
+    "name": "Puma Suede XL BMW M Motorsport",
+    "brand": "Puma",
+    "model": "Puma Suede XL BMW M Motorsport",
+    "sku": "PAPI-7482",
+    "category": "general",
+    "gender": "hombre",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/puma/hombre/puma-suede-xl-bmw-m-motorsport-tan.jpg"
+    ],
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Tan",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
     "id": "sneaker-puma-suede-xl-bmw-blanco",
     "name": "Puma Suede XL BMW M Motorsport",
     "brand": "Puma",
@@ -53061,6 +54065,86 @@ const BLOQUE_5: Sneaker[] = [
     "inquiriesCount": 0,
     "createdAt": "2026-10-15T17:09:34.501Z",
     "updatedAt": "2026-10-15T17:09:34.501Z"
+  },
+  {
+    "id": "sneaker-timberland-6-inch-x-louis-vuitton-black-monogram",
+    "name": "Timberland 6-Inch x Louis Vuitton",
+    "brand": "Otras",
+    "model": "Timberland 6-Inch x Louis Vuitton",
+    "sku": "PAPI-1684",
+    "category": "general",
+    "gender": "unisex",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/otras/timberland-6-inch-x-louis-vuitton-black-monogram.jpg"
+    ],
+    "sizes": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Black Monogram",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
+  },
+  {
+    "id": "sneaker-timberland-6-inch-x-louis-vuitton-wheat-monogram",
+    "name": "Timberland 6-Inch x Louis Vuitton",
+    "brand": "Otras",
+    "model": "Timberland 6-Inch x Louis Vuitton",
+    "sku": "PAPI-1920",
+    "category": "general",
+    "gender": "unisex",
+    "price": 179900,
+    "originalPrice": 219900,
+    "images": [
+      "/catalogo/sneakers/otras/timberland-6-inch-x-louis-vuitton-wheat-monogram.jpg"
+    ],
+    "sizes": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "status": "disponible",
+    "isFeatured": false,
+    "isNewArrival": true,
+    "isOriginalCertified": false,
+    "description": "",
+    "details": {
+      "condition": "En caja",
+      "colorway": "Wheat Monogram",
+      "includedItems": [
+        "Caja"
+      ]
+    },
+    "viewsCount": 0,
+    "inquiriesCount": 0,
+    "createdAt": "2026-12-10T16:14:38.763Z",
+    "updatedAt": "2026-12-10T16:14:38.763Z"
   },
   {
     "id": "sneaker-timberland-greenstride-motion-6-mid-menta",
