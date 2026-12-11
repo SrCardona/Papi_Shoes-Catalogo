@@ -7,6 +7,22 @@ import { useStore } from '../../context/StoreContext';
 import { useOcultarAlBajar } from '../../hooks/useOcultarAlBajar';
 import { cx, formatPrice } from '../../lib/utils';
 
+/* Mismo corte que `lg` de Tailwind: desde ahí los filtros van en la columna. */
+const ESCRITORIO = '(min-width: 1024px)';
+
+function useEsEscritorio() {
+  const [es, setEs] = useState(
+    () => typeof window !== 'undefined' && window.matchMedia(ESCRITORIO).matches,
+  );
+  useEffect(() => {
+    const mq = window.matchMedia(ESCRITORIO);
+    const cambio = () => setEs(mq.matches);
+    mq.addEventListener('change', cambio);
+    return () => mq.removeEventListener('change', cambio);
+  }, []);
+  return es;
+}
+
 export interface Conteos {
   porTalla: Map<string, number>;
   porMarca: Map<string, number>;
@@ -81,7 +97,13 @@ export function FilterRail(props: FiltrosProps) {
      mientras el visitante la está usando: con una hoja abierta, el cursor en el
      buscador o el selector de orden desplegado (un `select` nativo no avisa
      cuándo abre; mientras está abierto conserva el foco, y alcanza). */
-  const oculta = useOcultarAlBajar(hoja !== null || buscadorEnfocado || ordenEnfocado);
+  /* En escritorio la barra no se mueve nunca: va quieta arriba del catálogo y
+     los filtros, en la columna de la izquierda. Que se escondiera y volviera
+     con cada giro de la rueda movía todo lo que el visitante estaba usando. */
+  const escritorio = useEsEscritorio();
+  const oculta = useOcultarAlBajar(
+    escritorio || hoja !== null || buscadorEnfocado || ordenEnfocado,
+  );
 
   const pastillas = usePastillas(props);
   const ordenActual = SORT_OPTIONS.find((o) => o.value === filters.sortBy);
@@ -93,7 +115,7 @@ export function FilterRail(props: FiltrosProps) {
           moverla no recoloca nada y el catálogo no salta bajo el dedo. */}
       <div
         className={cx(
-          'border-y border-white/8 bg-basalt/40 sticky top-[68px] z-30 backdrop-blur-lg',
+          'border-y border-white/8 bg-basalt/40 sticky top-[68px] z-30 backdrop-blur-lg lg:static lg:z-auto lg:backdrop-blur-none',
           'transition-transform duration-200 ease-out will-change-transform',
           oculta && '-translate-y-full',
         )}
