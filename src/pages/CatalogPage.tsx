@@ -357,7 +357,7 @@ export function CatalogPage({
       <section className="max-w-[1400px] mx-auto px-5 lg:px-8 py-10 lg:grid lg:grid-cols-[260px_minmax(0,1fr)] lg:gap-10">
         <aside
           aria-label="Filtros"
-          className="hidden lg:block self-start sticky top-[148px] max-h-[calc(100dvh-168px)] overflow-y-auto overscroll-contain no-scrollbar pb-6"
+          className="hidden lg:block self-start sticky top-[92px] max-h-[calc(100dvh-112px)] overflow-y-auto overscroll-contain no-scrollbar pb-6"
         >
           <PanelFiltros {...propsFiltros} variante="lateral" />
         </aside>
