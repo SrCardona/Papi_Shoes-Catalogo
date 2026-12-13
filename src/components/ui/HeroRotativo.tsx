@@ -5,6 +5,8 @@ import { useMarcasAgrupadas } from '../../hooks/useMarcasPorLinea';
 import { useMovimientoReducido } from '../../hooks/useMovimientoReducido';
 import { MARCA_OTRAS } from '../../lib/marcas';
 import { cx } from '../../lib/utils';
+import { NAVIDAD } from '../../lib/temporada';
+import { GuirnaldaHero } from '../navidad/Guirnalda';
 
 /**
  * Los recortes del hero, en el orden en que rotan. Cada uno se aprobó a mano
@@ -21,9 +23,23 @@ const RECORTES: { id: string; src: string }[] = [
   { id: 'sneaker-nike-cortez-forrest-gump', src: '/recortes/sneakers/nike-cortez-forrest-gump.webp' },
   { id: 'sneaker-nike-dunk-low-unc', src: '/recortes/sneakers/nike-dunk-low-unc.webp' },
   { id: 'sneaker-adidas-campus-00s-gray', src: '/recortes/sneakers/adidas-campus-00s-gray.webp' },
+  { id: 'sneaker-nike-air-max-dn-black-white', src: '/recortes/originales/nike-air-max-dn-black-white.webp' },
+  { id: 'sneaker-nike-blazer-mid-77-vintage', src: '/recortes/sneakers/nike-blazer-mid-77-vintage.webp' },
+  { id: 'sneaker-nike-vomero-6-pink', src: '/recortes/originales/nike-vomero-6-pink.webp' },
+  { id: 'sneaker-guess-lensa', src: '/recortes/originales/guess-lensa.webp' },
 ];
 
 const INTERVALO_MS = 5000;
+
+/** Fisher-Yates: cada orden sale con la misma probabilidad. */
+function barajar<T>(lista: T[]): T[] {
+  const copia = [...lista];
+  for (let i = copia.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copia[i], copia[j]] = [copia[j], copia[i]];
+  }
+  return copia;
+}
 
 function usePestanaVisible(): boolean {
   const [visible, setVisible] = useState(() => !document.hidden);
@@ -36,10 +52,14 @@ function usePestanaVisible(): boolean {
 }
 
 /**
- * El tenis que flota sobre "EL TEMPLO". Rota cada cinco segundos con un
- * fundido, y se queda quieto cuando nadie lo puede mirar con calma: con el
- * puntero o el foco encima, con la pestaña al fondo y, siempre, con
- * movimiento reducido.
+ * El tenis que flota sobre "EL TEMPLO". Rota solo cada cinco segundos, en un
+ * orden al azar que cambia en cada visita, para que quien vuelve no vea
+ * siempre el mismo par primero.
+ *
+ * Se detiene con el mouse encima o con el foco del teclado, y con la pestaña
+ * al fondo. El toque en el teléfono no lo detiene: Safari deja el "encima"
+ * pegado después de tocar un punto, y el carrusel quedaba quieto para siempre.
+ * Con movimiento reducido sigue rotando, pero cambia sin fundido.
  */
 export function HeroRotativo() {
   const { sneakers } = useStore();
@@ -48,12 +68,15 @@ export function HeroRotativo() {
   const pestanaVisible = usePestanaVisible();
   const [actual, setActual] = useState(0);
   const [encima, setEncima] = useState(false);
+  /* El orden se baraja una vez al montar: si se barajara en cada render, el
+     par cambiaría de puesto en medio de la rotación. */
+  const [orden] = useState(() => barajar(RECORTES));
 
   /* Un par que el dueño quitó desde el panel sale de la rotación en vez de
      dejar un enlace a una ficha que ya no existe. */
   const pares = useMemo(() => {
     const porId = new Map(sneakers.map((s) => [s.id, s]));
-    return RECORTES.flatMap(({ id, src }) => {
+    return orden.flatMap(({ id, src }) => {
       const par = porId.get(id);
       if (!par) return [];
       const originales = par.category === 'originales';
@@ -72,11 +95,11 @@ export function HeroRotativo() {
         },
       ];
     });
-  }, [sneakers, agrupadas]);
+  }, [sneakers, agrupadas, orden]);
 
   const total = pares.length;
   const indice = total ? actual % total : 0;
-  const rota = total > 1 && !reducido && !encima && pestanaVisible;
+  const rota = total > 1 && !encima && pestanaVisible;
 
   /* Un `setTimeout` por vuelta y no un intervalo fijo: al soltar la pausa o
      elegir un punto, el siguiente cambio vuelve a contar cinco segundos
@@ -93,9 +116,9 @@ export function HeroRotativo() {
   return (
     <div
       className="relative z-[2] w-[min(86%,520px)] -mt-[clamp(24px,6vw,60px)] flex flex-col items-center"
-      onMouseEnter={() => setEncima(true)}
-      onMouseLeave={() => setEncima(false)}
-      onFocus={() => setEncima(true)}
+      onPointerEnter={(e) => e.pointerType === 'mouse' && setEncima(true)}
+      onPointerLeave={(e) => e.pointerType === 'mouse' && setEncima(false)}
+      onFocus={(e) => e.target.matches(':focus-visible') && setEncima(true)}
       onBlur={() => setEncima(false)}
     >
       {/* Todos montados y apilados en la misma celda: así la siguiente foto ya
@@ -109,7 +132,7 @@ export function HeroRotativo() {
       <Link
         to={par.to}
         aria-label={`${par.nombre}: ver más de la línea ${par.linea}`}
-        className="relative block w-full max-w-[480px] aspect-[2/1]"
+        className="relative z-[1] block w-full max-w-[480px] aspect-[2/1]"
       >
         {pares.map((p, i) => (
           <img
@@ -120,16 +143,25 @@ export function HeroRotativo() {
             decoding="async"
             fetchPriority={i === 0 ? 'high' : 'low'}
             className={cx(
-              'absolute inset-0 w-full h-full object-contain object-bottom transition-opacity duration-700 ease-out drop-shadow-[0_25px_30px_rgba(0,0,0,0.85)]',
+              'absolute inset-0 w-full h-full object-contain object-bottom drop-shadow-[0_25px_30px_rgba(0,0,0,0.85)]',
+              !reducido && 'transition-opacity duration-700 ease-out',
               i === indice ? 'opacity-100' : 'opacity-0',
             )}
           />
         ))}
       </Link>
-      <div
-        aria-hidden
-        className="w-[65%] max-w-[320px] h-4 -mt-1.5 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.7)_0%,rgba(0,0,0,0)_72%)] pointer-events-none"
-      />
+      {/* En Navidad el par descansa sobre la guirnalda: sube hasta tapar la
+          franja de abajo de la caja, donde se asienta la suela, y el tenis
+          queda por delante. Reemplaza la sombra de piso, que bajo el pino
+          quedaría flotando. */}
+      {NAVIDAD ? (
+        <GuirnaldaHero className="w-[92%] max-w-[440px] -mt-[9%]" />
+      ) : (
+        <div
+          aria-hidden
+          className="w-[65%] max-w-[320px] h-4 -mt-1.5 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.7)_0%,rgba(0,0,0,0)_72%)] pointer-events-none"
+        />
+      )}
 
       <p className="mt-3 text-rotulo font-semibold uppercase tracking-[0.18em] text-terciario">
         {par.nombre} · {par.linea}
