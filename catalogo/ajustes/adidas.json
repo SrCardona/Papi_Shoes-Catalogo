@@ -1179,5 +1179,391 @@
     "name": "Adidas Forum Low",
     "colorway": "Cream / Mint",
     "sizes": "36-39"
+  },
+  "adidas-sl-72-zebra-black": {
+    "name": "Adidas SL 72",
+    "colorway": "Zebra / Black",
+    "sizes": "36-39"
+  },
+  "adidas-spezial-cream-red-gum": {
+    "name": "Adidas Spezial",
+    "colorway": "Cream / Red / Gum",
+    "sizes": "36-39"
+  },
+  "adidas-eqt-equipment-core-black-white": {
+    "name": "Adidas EQT Equipment",
+    "colorway": "Core Black / White",
+    "sizes": "40-44"
+  },
+  "adidas-adizero-evo-sl-red-black": {
+    "name": "Adidas Adizero Evo SL",
+    "colorway": "Red / Black",
+    "sizes": "40-44"
+  },
+  "adidas-samba-crochet-brown-cream-gum": {
+    "name": "Adidas Samba Crochet",
+    "colorway": "Brown / Cream / Gum",
+    "sizes": "36-39"
+  },
+  "adidas-adizero-prime-white-navy-red": {
+    "name": "Adidas Adizero Prime",
+    "colorway": "White / Navy / Red",
+    "sizes": "40-44"
+  },
+  "adidas-campus-00s-black-crystal": {
+    "name": "Adidas Campus 00s",
+    "colorway": "Black / Crystal",
+    "sizes": "36-39"
+  },
+  "adidas-response-super-white-grey-orange": {
+    "name": "Adidas Response Super",
+    "colorway": "White / Grey / Orange",
+    "sizes": "40-44"
+  },
+  "adidas-adistar-green-white-teal": {
+    "name": "Adidas Adistar",
+    "colorway": "Green / White / Teal",
+    "sizes": "40-44"
+  },
+  "adidas-sl-72-brown-cream": {
+    "name": "Adidas SL 72",
+    "colorway": "Brown / Cream",
+    "sizes": "36-39"
+  },
+  "adidas-adizero-grey-black": {
+    "name": "Adidas Adizero",
+    "colorway": "Grey / Black",
+    "sizes": "40-44"
+  },
+  "adidas-supernova-ease-2-core-black-cloud-white-red": {
+    "name": "Adidas Supernova Ease 2",
+    "colorway": "Core Black / Cloud White / Red",
+    "sizes": "40-44"
+  },
+  "adidas-samba-white-grey-gum": {
+    "name": "Adidas Samba",
+    "colorway": "White / Grey / Gum",
+    "sizes": "36-39"
+  },
+  "adidas-adizero-prime-white-light-blue": {
+    "name": "Adidas Adizero Prime",
+    "colorway": "White / Light Blue",
+    "sizes": "36-39"
+  },
+  "adidas-adizero-white-black": {
+    "name": "Adidas Adizero",
+    "colorway": "White / Black",
+    "sizes": "36-39"
+  },
+  "adidas-adizero-black-white": {
+    "name": "Adidas Adizero",
+    "colorway": "Black / White",
+    "sizes": "40-44"
+  },
+  "adidas-adizero-max-run-black-white": {
+    "name": "Adidas Adizero Max Run",
+    "colorway": "Black / White",
+    "sizes": "40-44"
+  },
+  "adidas-eqt-equipment-khaki-navy": {
+    "name": "Adidas EQT Equipment",
+    "colorway": "Khaki / Navy",
+    "sizes": "40-44"
+  },
+  "adidas-adizero-max-run-cream-white": {
+    "name": "Adidas Adizero Max Run",
+    "colorway": "Cream / White",
+    "sizes": "36-39"
+  },
+  "adidas-supernova-black-white": {
+    "name": "Adidas Supernova",
+    "colorway": "Black / White",
+    "sizes": "36-39"
+  },
+  "adidas-adizero-beige-gum": {
+    "name": "Adidas Adizero",
+    "colorway": "Beige / Gum",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  },
+  "adidas-adizero-grey-white": {
+    "name": "Adidas Adizero",
+    "colorway": "Grey / White",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  },
+  "adidas-adizero-white-black-2": {
+    "name": "Adidas Adizero",
+    "colorway": "White / Black",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  },
+  "adidas-adizero-pro-white-black": {
+    "name": "Adidas Adizero Pro",
+    "colorway": "White / Black",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  },
+  "adidas-adizero-pro-grey-black": {
+    "name": "Adidas Adizero Pro",
+    "colorway": "Grey / Black",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  },
+  "adidas-adizero-pro-navy-white": {
+    "name": "Adidas Adizero Pro",
+    "colorway": "Navy / White",
+    "sizes": [
+      40,
+      41
+    ]
+  },
+  "adidas-campus-00s-cream-black-gum": {
+    "name": "Adidas Campus 00s",
+    "colorway": "Cream / Black / Gum",
+    "sizes": "40-44"
+  },
+  "adidas-campus-00s-brown-white": {
+    "name": "Adidas Campus 00s",
+    "colorway": "Brown / White",
+    "sizes": "40-44"
+  },
+  "adidas-campus-00s-black-white-gum": {
+    "name": "Adidas Campus 00s",
+    "colorway": "Black / White / Gum",
+    "sizes": "40-44"
+  },
+  "adidas-campus-00s-brown": {
+    "name": "Adidas Campus 00s",
+    "colorway": "Brown",
+    "sizes": [
+      36,
+      37,
+      38,
+      39
+    ]
+  },
+  "adidas-hyperboost-navy-blue-gradient": {
+    "name": "Adidas Hyperboost",
+    "colorway": "Navy / Blue Gradient",
+    "sizes": "40-44"
+  },
+  "adidas-hyperboost-burgundy-pink": {
+    "name": "Adidas Hyperboost",
+    "colorway": "Burgundy / Pink",
+    "sizes": "40-44"
+  },
+  "adidas-hyperboost-royal-blue-sky": {
+    "name": "Adidas Hyperboost",
+    "colorway": "Royal Blue / Sky",
+    "sizes": "40-44"
+  },
+  "adidas-superstar-x-louis-vuitton-black-monogram": {
+    "name": "Adidas Superstar x Louis Vuitton",
+    "colorway": "Black Monogram",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  },
+  "adidas-superstar-x-louis-vuitton-white-monogram": {
+    "name": "Adidas Superstar x Louis Vuitton",
+    "colorway": "White Monogram",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  },
+  "adidas-superstar-x-louis-vuitton-black-monogram-2": {
+    "name": "Adidas Superstar x Louis Vuitton",
+    "colorway": "Black Monogram",
+    "sizes": [
+      36,
+      37,
+      38,
+      39
+    ]
+  },
+  "adidas-superstar-x-louis-vuitton-white-monogram-2": {
+    "name": "Adidas Superstar x Louis Vuitton",
+    "colorway": "White Monogram",
+    "sizes": [
+      36,
+      39
+    ]
+  },
+  "adidas-superstar-x-louis-vuitton-white-pink-monogram": {
+    "name": "Adidas Superstar x Louis Vuitton",
+    "colorway": "White / Pink Monogram",
+    "sizes": [
+      37,
+      39
+    ]
+  },
+  "adidas-campus-00s-brillo-black-white-glitter": {
+    "name": "Adidas Campus 00s Brillo",
+    "colorway": "Black / White Glitter",
+    "sizes": "36-39"
+  },
+  "adidas-campus-00s-brillo-triple-black-glitter": {
+    "name": "Adidas Campus 00s Brillo",
+    "colorway": "Triple Black Glitter",
+    "sizes": "36-39"
+  },
+  "adidas-campus-00s-brillo-black-white-gum-glitter": {
+    "name": "Adidas Campus 00s Brillo",
+    "colorway": "Black / White / Gum Glitter",
+    "sizes": "36-39"
+  },
+  "adidas-samba-white-black-gum": {
+    "name": "Adidas Samba",
+    "colorway": "White / Black / Gum",
+    "sizes": [
+      36,
+      37,
+      38,
+      39
+    ]
+  },
+  "adidas-samba-brown-cream-gum": {
+    "name": "Adidas Samba",
+    "colorway": "Brown / Cream / Gum",
+    "sizes": "36-39"
+  },
+  "adidas-gazelle-bold-brown-pink-gum": {
+    "name": "Adidas Gazelle Bold",
+    "colorway": "Brown / Pink / Gum",
+    "sizes": "36-39"
+  },
+  "adidas-superstar-white-mint": {
+    "name": "Adidas Superstar",
+    "colorway": "White / Mint",
+    "sizes": "36-39"
+  },
+  "adidas-hyperboost-black-pink": {
+    "name": "Adidas Hyperboost",
+    "colorway": "Black / Pink",
+    "sizes": "40-44"
+  },
+  "adidas-samba-jane-white-black-gum": {
+    "name": "Adidas Samba Jane",
+    "colorway": "White / Black / Gum",
+    "sizes": "36-39"
+  },
+  "adidas-supernova-black-white-red": {
+    "name": "Adidas Supernova",
+    "colorway": "Black / White / Red",
+    "sizes": "40-44"
+  },
+  "adidas-samba-light-blue-gum": {
+    "name": "Adidas Samba",
+    "colorway": "Light Blue / Gum",
+    "sizes": "36-39"
+  },
+  "adidas-jellyfish-gold-black": {
+    "name": "Adidas Jellyfish",
+    "colorway": "Gold / Black",
+    "sizes": "40-44"
+  },
+  "adidas-adizero-cream-white": {
+    "name": "Adidas Adizero",
+    "colorway": "Cream / White",
+    "sizes": "36-39"
+  },
+  "adidas-adizero-black-white-2": {
+    "name": "Adidas Adizero",
+    "colorway": "Black / White",
+    "sizes": "36-39"
+  },
+  "adidas-supernova-white-black-volt": {
+    "name": "Adidas Supernova",
+    "colorway": "White / Black / Volt",
+    "sizes": "40-44"
+  },
+  "adidas-supernova-grey-white": {
+    "name": "Adidas Supernova",
+    "colorway": "Grey / White",
+    "sizes": "40-44"
+  },
+  "adidas-supernova-navy-blue-white": {
+    "name": "Adidas Supernova",
+    "colorway": "Navy / Blue / White",
+    "sizes": "40-44"
+  },
+  "adidas-supernova-cream-brown": {
+    "name": "Adidas Supernova",
+    "colorway": "Cream / Brown",
+    "sizes": "36-39"
+  },
+  "adidas-supernova-black-white-2": {
+    "name": "Adidas Supernova",
+    "colorway": "Black / White",
+    "sizes": "36-44"
+  },
+  "adidas-supernova-white-light-blue": {
+    "name": "Adidas Supernova",
+    "colorway": "White / Light Blue",
+    "sizes": "36-39"
+  },
+  "adidas-supernova-black-mint": {
+    "name": "Adidas Supernova",
+    "colorway": "Black / Mint",
+    "sizes": "36-39"
+  },
+  "adidas-superstar-white-black-2": {
+    "name": "Adidas Superstar",
+    "colorway": "White / Black",
+    "sizes": "36-39"
+  },
+  "adidas-ultraboost-white-pink": {
+    "name": "Adidas Ultraboost",
+    "colorway": "White / Pink",
+    "sizes": "36-39"
+  },
+  "adidas-samba-white-black-gum-2": {
+    "name": "Adidas Samba",
+    "colorway": "White / Black / Gum",
+    "sizes": "36-39"
+  },
+  "adidas-superstar-olive-green": {
+    "name": "Adidas Superstar",
+    "colorway": "Olive / Green",
+    "sizes": "40-44"
+  },
+  "adidas-bounce-black-white": {
+    "name": "Adidas Bounce",
+    "colorway": "Black / White",
+    "sizes": "40-44"
   }
 }

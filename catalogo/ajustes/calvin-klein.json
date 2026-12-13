@@ -173,5 +173,20 @@
     "name": "Calvin Klein Black Monogram",
     "colorway": "Black Monogram",
     "sizes": "37-44"
+  },
+  "calvin-klein-runner-black-coral": {
+    "name": "Calvin Klein Runner",
+    "colorway": "Black / Coral",
+    "sizes": "40-44"
+  },
+  "calvin-klein-runner-triple-white": {
+    "name": "Calvin Klein Runner",
+    "colorway": "Triple White",
+    "sizes": "40-44"
+  },
+  "calvin-klein-camina-black-2": {
+    "name": "Calvin Klein Camina",
+    "colorway": "Black",
+    "sizes": "40-44"
   }
 }

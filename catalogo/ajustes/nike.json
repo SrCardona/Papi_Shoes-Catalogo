@@ -2448,5 +2448,794 @@
     "name": "Nike Shox R4",
     "colorway": "White / Black / Orange",
     "sizes": "40-44"
+  },
+  "nike-air-force-1-low-x-stussy-triple-black": {
+    "name": "Nike Air Force 1 Low x Stüssy",
+    "colorway": "Triple Black",
+    "sizes": "40-44"
+  },
+  "nike-air-force-1-low-foamposite-black-purple-iridescent": {
+    "name": "Nike Air Force 1 Low Foamposite",
+    "colorway": "Black / Purple Iridescent",
+    "sizes": "40-44"
+  },
+  "nike-air-force-1-low-foamposite-triple-black": {
+    "name": "Nike Air Force 1 Low Foamposite",
+    "colorway": "Triple Black",
+    "sizes": "40-44"
+  },
+  "nike-air-force-1-low-x-the-north-face-sail-brown": {
+    "name": "Nike Air Force 1 Low x The North Face",
+    "colorway": "Sail / Brown",
+    "sizes": "40-44"
+  },
+  "nike-air-force-1-low-triple-white": {
+    "name": "Nike Air Force 1 Low",
+    "colorway": "Triple White",
+    "sizes": "36-44"
+  },
+  "nike-hot-step-air-terra-x-nocta-white-university-red": {
+    "name": "Nike Hot Step Air Terra x Nocta",
+    "colorway": "White / University Red",
+    "sizes": "40-44"
+  },
+  "nike-air-max-plus-tn-white-black": {
+    "name": "Nike Air Max Plus TN",
+    "colorway": "White / Black",
+    "sizes": "40-44"
+  },
+  "nike-air-max-plus-tn-black-white": {
+    "name": "Nike Air Max Plus TN",
+    "colorway": "Black / White",
+    "sizes": "40-44"
+  },
+  "nike-air-max-plus-tn-black-photo-blue": {
+    "name": "Nike Air Max Plus TN",
+    "colorway": "Black / Photo Blue",
+    "sizes": "40-44"
+  },
+  "nike-mind-001-slide-black-orange": {
+    "name": "Nike Mind 001 Slide",
+    "colorway": "Black / Orange",
+    "sizes": [
+      36,
+      37,
+      38,
+      39
+    ]
+  },
+  "nike-mind-001-slide-cream": {
+    "name": "Nike Mind 001 Slide",
+    "colorway": "Cream",
+    "sizes": [
+      36,
+      37,
+      38,
+      39
+    ]
+  },
+  "nike-mind-001-slide-triple-white": {
+    "name": "Nike Mind 001 Slide",
+    "colorway": "Triple White",
+    "sizes": [
+      36,
+      37,
+      38,
+      39
+    ]
+  },
+  "nike-mind-001-slide-red": {
+    "name": "Nike Mind 001 Slide",
+    "colorway": "Red",
+    "sizes": [
+      36,
+      37,
+      38,
+      39
+    ]
+  },
+  "nike-mind-001-slide-white-orange": {
+    "name": "Nike Mind 001 Slide",
+    "colorway": "White / Orange",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  },
+  "nike-mind-001-slide-hot-pink": {
+    "name": "Nike Mind 001 Slide",
+    "colorway": "Hot Pink",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  },
+  "nike-air-pegasus-2005-white-black": {
+    "name": "Nike Air Pegasus 2005",
+    "colorway": "White / Black",
+    "sizes": [
+      40,
+      43,
+      44
+    ]
+  },
+  "nike-air-pegasus-2005-white-metallic-silver-burgundy": {
+    "name": "Nike Air Pegasus 2005",
+    "colorway": "White / Metallic Silver / Burgundy",
+    "sizes": [
+      42,
+      43
+    ]
+  },
+  "nike-air-pegasus-2005-white-metallic-silver-grey": {
+    "name": "Nike Air Pegasus 2005",
+    "colorway": "White / Metallic Silver / Grey",
+    "sizes": [
+      43
+    ]
+  },
+  "nike-moto-2k-white-metallic-silver-red": {
+    "name": "Nike Moto 2K",
+    "colorway": "White / Metallic Silver / Red",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  },
+  "nike-vomero-roam-pink-black": {
+    "name": "Nike Vomero Roam",
+    "colorway": "Pink / Black",
+    "sizes": "36-39"
+  },
+  "nike-air-force-1-low-x-nocta-love-you-forever-triple-white": {
+    "name": "Nike Air Force 1 Low x Nocta Love You Forever",
+    "colorway": "Triple White",
+    "sizes": [
+      36,
+      37,
+      38,
+      39
+    ]
+  },
+  "nike-air-max-correlate-white-black-green": {
+    "name": "Nike Air Max Correlate",
+    "colorway": "White / Black / Green",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  },
+  "nike-winflo-pro-triple-white": {
+    "name": "Nike Winflo Pro",
+    "colorway": "Triple White",
+    "sizes": "40-44"
+  },
+  "nike-winflo-pro-white-navy-red": {
+    "name": "Nike Winflo Pro",
+    "colorway": "White / Navy / Red",
+    "sizes": "40-44"
+  },
+  "nike-winflo-pro-navy-red": {
+    "name": "Nike Winflo Pro",
+    "colorway": "Navy / Red",
+    "sizes": "40-44"
+  },
+  "nike-winflo-pro-black-red": {
+    "name": "Nike Winflo Pro",
+    "colorway": "Black / Red",
+    "sizes": "40-44"
+  },
+  "nike-winflo-pro-black-rose-gold": {
+    "name": "Nike Winflo Pro",
+    "colorway": "Black / Rose Gold",
+    "sizes": "40-44"
+  },
+  "nike-winflo-pro-black-white": {
+    "name": "Nike Winflo Pro",
+    "colorway": "Black / White",
+    "sizes": "40-44"
+  },
+  "nike-winflo-pro-dark-grey": {
+    "name": "Nike Winflo Pro",
+    "colorway": "Dark Grey",
+    "sizes": "40-44"
+  },
+  "nike-winflo-pro-white-cream": {
+    "name": "Nike Winflo Pro",
+    "colorway": "White / Cream",
+    "sizes": "36-39"
+  },
+  "nike-winflo-pro-black-white-2": {
+    "name": "Nike Winflo Pro",
+    "colorway": "Black / White",
+    "sizes": "36-39"
+  },
+  "nike-winflo-pro-triple-white-2": {
+    "name": "Nike Winflo Pro",
+    "colorway": "Triple White",
+    "sizes": "36-39"
+  },
+  "nike-winflo-pro-cream-orange": {
+    "name": "Nike Winflo Pro",
+    "colorway": "Cream / Orange",
+    "sizes": "36-39"
+  },
+  "nike-winflo-pro-pink": {
+    "name": "Nike Winflo Pro",
+    "colorway": "Pink",
+    "sizes": "36-39"
+  },
+  "nike-mind-001-grey": {
+    "name": "Nike Mind 001",
+    "colorway": "Grey",
+    "sizes": "40-44"
+  },
+  "nike-mind-001-cream": {
+    "name": "Nike Mind 001",
+    "colorway": "Cream",
+    "sizes": "40-44"
+  },
+  "nike-mind-001-lilac": {
+    "name": "Nike Mind 001",
+    "colorway": "Lilac",
+    "sizes": "40-44"
+  },
+  "nike-zoom-speed-x-white-navy-red": {
+    "name": "Nike Zoom Speed X",
+    "colorway": "White / Navy / Red",
+    "sizes": [
+      40,
+      41,
+      42,
+      43
+    ]
+  },
+  "nike-zoom-speed-x-triple-white": {
+    "name": "Nike Zoom Speed X",
+    "colorway": "Triple White",
+    "sizes": [
+      40,
+      41,
+      42,
+      43
+    ]
+  },
+  "nike-zoom-speed-x-navy-red": {
+    "name": "Nike Zoom Speed X",
+    "colorway": "Navy / Red",
+    "sizes": [
+      40,
+      41,
+      43
+    ]
+  },
+  "nike-air-max-plus-7-white-green": {
+    "name": "Nike Air Max Plus 7",
+    "colorway": "White / Green",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  },
+  "nike-air-max-plus-7-black-white": {
+    "name": "Nike Air Max Plus 7",
+    "colorway": "Black / White",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  },
+  "nike-skate-2-metallic-silver-white": {
+    "name": "Nike Skate 2 Metallic Silver / White",
+    "colorway": "Metallic Silver / White",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  },
+  "nike-pegasus-plus-white-teal": {
+    "name": "Nike Pegasus Plus",
+    "colorway": "White / Teal",
+    "sizes": [
+      36,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  "nike-pegasus-plus-white-navy": {
+    "name": "Nike Pegasus Plus",
+    "colorway": "White / Navy",
+    "sizes": [
+      36,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  "nike-pegasus-plus-grey-black": {
+    "name": "Nike Pegasus Plus",
+    "colorway": "Grey / Black",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  },
+  "nike-pegasus-plus-white-metallic-silver": {
+    "name": "Nike Pegasus Plus",
+    "colorway": "White / Metallic Silver",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  },
+  "nike-initiator-white-navy-grey": {
+    "name": "Nike Initiator",
+    "colorway": "White / Navy / Grey",
+    "sizes": [
+      36,
+      37,
+      38,
+      39
+    ]
+  },
+  "nike-dunk-low-dark-green-white-pink": {
+    "name": "Nike Dunk Low",
+    "colorway": "Dark Green / White / Pink",
+    "sizes": "40-44"
+  },
+  "nike-dunk-low-light-blue-pink": {
+    "name": "Nike Dunk Low",
+    "colorway": "Light Blue / Pink",
+    "sizes": "36-39"
+  },
+  "nike-dunk-low-sail-pink-brown": {
+    "name": "Nike Dunk Low",
+    "colorway": "Sail / Pink / Brown",
+    "sizes": "36-44"
+  },
+  "nike-dunk-low-pink-white": {
+    "name": "Nike Dunk Low",
+    "colorway": "Pink / White",
+    "sizes": "36-39"
+  },
+  "nike-dunk-low-pink-burgundy": {
+    "name": "Nike Dunk Low",
+    "colorway": "Pink / Burgundy",
+    "sizes": "36-39"
+  },
+  "nike-dunk-low-grey-brown-sail": {
+    "name": "Nike Dunk Low",
+    "colorway": "Grey / Brown / Sail",
+    "sizes": "40-44"
+  },
+  "nike-dunk-low-lilac-mint": {
+    "name": "Nike Dunk Low",
+    "colorway": "Lilac / Mint",
+    "sizes": "36-39"
+  },
+  "nike-dunk-low-sail-green-orange": {
+    "name": "Nike Dunk Low",
+    "colorway": "Sail / Green / Orange",
+    "sizes": "36-44"
+  },
+  "nike-air-max-90-triple-black": {
+    "name": "Nike Air Max 90",
+    "colorway": "Triple Black",
+    "sizes": "40-44"
+  },
+  "nike-structure-pink-white": {
+    "name": "Nike Structure",
+    "colorway": "Pink / White",
+    "sizes": "36-39"
+  },
+  "nike-air-force-1-low-sail-purple-floral": {
+    "name": "Nike Air Force 1 Low",
+    "colorway": "Sail / Purple Floral",
+    "sizes": "36-39"
+  },
+  "nike-zoom-fly-white-blue-black": {
+    "name": "Nike Zoom Fly",
+    "colorway": "White / Blue / Black",
+    "sizes": "36-39"
+  },
+  "nike-air-force-1-mid-black-grey-red": {
+    "name": "Nike Air Force 1 Mid",
+    "colorway": "Black / Grey / Red",
+    "sizes": "40-44"
+  },
+  "nike-dunk-low-grey-black-gum": {
+    "name": "Nike Dunk Low",
+    "colorway": "Grey / Black / Gum",
+    "sizes": "40-44"
+  },
+  "nike-initiator-white-navy-cream": {
+    "name": "Nike Initiator",
+    "colorway": "White / Navy / Cream",
+    "sizes": "36-39"
+  },
+  "nike-initiator-triple-white": {
+    "name": "Nike Initiator",
+    "colorway": "Triple White",
+    "sizes": "36-39"
+  },
+  "nike-initiator-white-brown": {
+    "name": "Nike Initiator",
+    "colorway": "White / Brown",
+    "sizes": "36-39"
+  },
+  "nike-air-force-1-low-triple-white-2": {
+    "name": "Nike Air Force 1 Low",
+    "colorway": "Triple White",
+    "sizes": "40-44"
+  },
+  "nike-dunk-low-light-blue-white": {
+    "name": "Nike Dunk Low",
+    "colorway": "Light Blue / White",
+    "sizes": "40-44"
+  },
+  "nike-shox-ride-2-white-black-orange": {
+    "name": "Nike Shox Ride 2",
+    "colorway": "White / Black / Orange",
+    "sizes": "40-44"
+  },
+  "nike-shox-ride-2-white-silver-red": {
+    "name": "Nike Shox Ride 2",
+    "colorway": "White / Silver / Red",
+    "sizes": "40-44"
+  },
+  "nike-shox-r4-triple-white": {
+    "name": "Nike Shox R4",
+    "colorway": "Triple White",
+    "sizes": "36-39"
+  },
+  "nike-shox-r4-pink-orange": {
+    "name": "Nike Shox R4",
+    "colorway": "Pink / Orange",
+    "sizes": "36-39"
+  },
+  "nike-air-force-1-low-yellow-orange": {
+    "name": "Nike Air Force 1 Low",
+    "colorway": "Yellow / Orange",
+    "sizes": "40-44"
+  },
+  "nike-air-force-1-low-black-monogram": {
+    "name": "Nike Air Force 1 Low",
+    "colorway": "Black Monogram",
+    "sizes": "40-44"
+  },
+  "nike-air-force-1-low-sail-grey": {
+    "name": "Nike Air Force 1 Low",
+    "colorway": "Sail / Grey",
+    "sizes": "40-44"
+  },
+  "nike-air-force-1-low-brown-suede": {
+    "name": "Nike Air Force 1 Low",
+    "colorway": "Brown Suede",
+    "sizes": "40-44"
+  },
+  "nike-blazer-low-jumbo-black-white": {
+    "name": "Nike Blazer Low Jumbo",
+    "colorway": "Black / White",
+    "sizes": "40-44"
+  },
+  "nike-blazer-low-jumbo-grey-suede-white": {
+    "name": "Nike Blazer Low Jumbo",
+    "colorway": "Grey Suede / White",
+    "sizes": "40-44"
+  },
+  "nike-air-max-ishod-sail-navy-gum": {
+    "name": "Nike Air Max Ishod",
+    "colorway": "Sail / Navy / Gum",
+    "sizes": "40-44"
+  },
+  "nike-air-max-ishod-triple-black": {
+    "name": "Nike Air Max Ishod",
+    "colorway": "Triple Black",
+    "sizes": "40-44"
+  },
+  "nike-dunk-low-black-white-gum": {
+    "name": "Nike Dunk Low",
+    "colorway": "Black / White / Gum",
+    "sizes": "40-44"
+  },
+  "nike-v2k-run-sail-pink": {
+    "name": "Nike V2K Run",
+    "colorway": "Sail / Pink",
+    "sizes": "36-39"
+  },
+  "nike-metcon-white-purple": {
+    "name": "Nike Metcon",
+    "colorway": "White / Purple",
+    "sizes": "36-39"
+  },
+  "nike-air-max-bw-triple-black": {
+    "name": "Nike Air Max BW",
+    "colorway": "Triple Black",
+    "sizes": "40-44"
+  },
+  "nike-air-max-bw-white-blue": {
+    "name": "Nike Air Max BW",
+    "colorway": "White / Blue",
+    "sizes": "40-44"
+  },
+  "nike-air-max-bw-grey-navy-red": {
+    "name": "Nike Air Max BW",
+    "colorway": "Grey / Navy / Red",
+    "sizes": "40-44"
+  },
+  "nike-air-max-bw-white-grey-black": {
+    "name": "Nike Air Max BW",
+    "colorway": "White / Grey / Black",
+    "sizes": "40-44"
+  },
+  "nike-v2k-run-triple-black": {
+    "name": "Nike V2K Run",
+    "colorway": "Triple Black",
+    "sizes": "40-44"
+  },
+  "nike-v2k-run-white-metallic-silver-black": {
+    "name": "Nike V2K Run",
+    "colorway": "White / Metallic Silver / Black",
+    "sizes": "36-39"
+  },
+  "nike-v2k-run-burgundy-silver": {
+    "name": "Nike V2K Run",
+    "colorway": "Burgundy / Silver",
+    "sizes": "36-39"
+  },
+  "nike-v2k-run-white-silver-beige": {
+    "name": "Nike V2K Run",
+    "colorway": "White / Silver / Beige",
+    "sizes": "36-39"
+  },
+  "nike-v2k-run-white-silver-lilac": {
+    "name": "Nike V2K Run",
+    "colorway": "White / Silver / Lilac",
+    "sizes": "36-39"
+  },
+  "nike-p-6000-sail-brown": {
+    "name": "Nike P-6000",
+    "colorway": "Sail / Brown",
+    "sizes": "40-44"
+  },
+  "nike-p-6000-pink": {
+    "name": "Nike P-6000",
+    "colorway": "Pink",
+    "sizes": "36-39"
+  },
+  "nike-air-max-270-burgundy": {
+    "name": "Nike Air Max 270",
+    "colorway": "Burgundy",
+    "sizes": "36-39"
+  },
+  "nike-air-max-270-white-gold": {
+    "name": "Nike Air Max 270",
+    "colorway": "White / Gold",
+    "sizes": "36-39"
+  },
+  "nike-air-max-270-white-black-teal": {
+    "name": "Nike Air Max 270",
+    "colorway": "White / Black / Teal",
+    "sizes": "36-44"
+  },
+  "nike-air-max-270-white-silver": {
+    "name": "Nike Air Max 270",
+    "colorway": "White / Silver",
+    "sizes": "36-44"
+  },
+  "nike-air-max-270-dark-grey": {
+    "name": "Nike Air Max 270",
+    "colorway": "Dark Grey",
+    "sizes": "36-44"
+  },
+  "nike-air-max-270-white-pink": {
+    "name": "Nike Air Max 270",
+    "colorway": "White / Pink",
+    "sizes": "36-39"
+  },
+  "nike-air-max-270-white-green": {
+    "name": "Nike Air Max 270",
+    "colorway": "White / Green",
+    "sizes": "40-44"
+  },
+  "nike-air-max-270-white-royal-blue": {
+    "name": "Nike Air Max 270",
+    "colorway": "White / Royal Blue",
+    "sizes": "36-44"
+  },
+  "nike-air-tuned-max-teal-black": {
+    "name": "Nike Air Tuned Max",
+    "colorway": "Teal / Black",
+    "sizes": "40-44"
+  },
+  "nike-air-max-plus-tn-navy-black": {
+    "name": "Nike Air Max Plus TN",
+    "colorway": "Navy / Black",
+    "sizes": "40-44"
+  },
+  "nike-air-max-plus-tn-grey-black": {
+    "name": "Nike Air Max Plus TN",
+    "colorway": "Grey / Black",
+    "sizes": "40-44"
+  },
+  "nike-air-max-90-white-black-yellow": {
+    "name": "Nike Air Max 90",
+    "colorway": "White / Black / Yellow",
+    "sizes": "40-44"
+  },
+  "nike-air-max-90-white-grey-red": {
+    "name": "Nike Air Max 90",
+    "colorway": "White / Grey / Red",
+    "sizes": "40-44"
+  },
+  "nike-air-max-90-sail-olive": {
+    "name": "Nike Air Max 90",
+    "colorway": "Sail / Olive",
+    "sizes": "40-44"
+  },
+  "nike-air-max-97-triple-black": {
+    "name": "Nike Air Max 97",
+    "colorway": "Triple Black",
+    "sizes": "36-39"
+  },
+  "nike-air-max-dn-x-supreme-black-yellow": {
+    "name": "Nike Air Max DN x Supreme",
+    "colorway": "Black / Yellow",
+    "sizes": "40-44"
+  },
+  "nike-shox-triple-black": {
+    "name": "Nike Shox",
+    "colorway": "Triple Black",
+    "sizes": "40-44"
+  },
+  "nike-shox-white-red": {
+    "name": "Nike Shox",
+    "colorway": "White / Red",
+    "sizes": "40-44"
+  },
+  "nike-shox-ride-2-triple-white": {
+    "name": "Nike Shox Ride 2",
+    "colorway": "Triple White",
+    "sizes": "40-44"
+  },
+  "nike-shox-ride-2-white-brown-blue": {
+    "name": "Nike Shox Ride 2",
+    "colorway": "White / Brown / Blue",
+    "sizes": "40-44"
+  },
+  "nike-shox-ride-2-black-red": {
+    "name": "Nike Shox Ride 2",
+    "colorway": "Black / Red",
+    "sizes": "40-44"
+  },
+  "nike-zoomx-white-blue-gradient": {
+    "name": "Nike ZoomX",
+    "colorway": "White / Blue Gradient",
+    "sizes": "36-39"
+  },
+  "nike-zoomx-lilac-gold": {
+    "name": "Nike ZoomX",
+    "colorway": "Lilac / Gold",
+    "sizes": "40-44"
+  },
+  "nike-zoomx-white-orange": {
+    "name": "Nike ZoomX",
+    "colorway": "White / Orange",
+    "sizes": "40-44"
+  },
+  "nike-zoomx-mint": {
+    "name": "Nike ZoomX",
+    "colorway": "Mint",
+    "sizes": "36-39"
+  },
+  "nike-zoomx-white-burgundy": {
+    "name": "Nike ZoomX",
+    "colorway": "White / Burgundy",
+    "sizes": "36-39"
+  },
+  "nike-zoomx-white-lilac": {
+    "name": "Nike ZoomX",
+    "colorway": "White / Lilac",
+    "sizes": "36-39"
+  },
+  "nike-ava-rover-triple-black": {
+    "name": "Nike Ava Rover",
+    "colorway": "Triple Black",
+    "sizes": "40-44"
+  },
+  "nike-ava-rover-black-cream": {
+    "name": "Nike Ava Rover",
+    "colorway": "Black / Cream",
+    "sizes": "40-44"
+  },
+  "nike-dunk-low-panda-white-black": {
+    "name": "Nike Dunk Low Panda",
+    "colorway": "White / Black",
+    "sizes": "36-44"
+  },
+  "nike-dunk-low-taupe-suede": {
+    "name": "Nike Dunk Low",
+    "colorway": "Taupe Suede",
+    "sizes": "36-39"
+  },
+  "nike-air-max-270-react-x-travis-scott-cactus-trails": {
+    "name": "Nike Air Max 270 React x Travis Scott",
+    "colorway": "Cactus Trails",
+    "sizes": "40-44"
+  },
+  "nike-air-max-90-olive-black-sail": {
+    "name": "Nike Air Max 90",
+    "colorway": "Olive / Black / Sail",
+    "sizes": "40-44"
+  },
+  "nike-air-max-90-white-red-navy": {
+    "name": "Nike Air Max 90",
+    "colorway": "White / Red / Navy",
+    "sizes": "40-44"
+  },
+  "nike-air-max-1-white-pink": {
+    "name": "Nike Air Max 1",
+    "colorway": "White / Pink",
+    "sizes": "36-39"
+  },
+  "nike-air-max-1-white-grey": {
+    "name": "Nike Air Max 1",
+    "colorway": "White / Grey",
+    "sizes": "36-39"
+  },
+  "nike-lamelo-mb-04-green-orange": {
+    "name": "Nike LaMelo MB.04",
+    "colorway": "Green / Orange",
+    "sizes": "40-44"
+  },
+  "nike-kyrie-white-purple": {
+    "name": "Nike Kyrie",
+    "colorway": "White / Purple",
+    "sizes": "40-44"
+  },
+  "nike-kyrie-white-brown": {
+    "name": "Nike Kyrie",
+    "colorway": "White / Brown",
+    "sizes": "40-44"
+  },
+  "nike-tekno-white-silver": {
+    "name": "Nike Tekno",
+    "colorway": "White / Silver",
+    "sizes": "36-39"
+  },
+  "nike-air-max-zephyr-white-black": {
+    "name": "Nike Air Max Zephyr",
+    "colorway": "White / Black",
+    "sizes": "36-39"
   }
 }

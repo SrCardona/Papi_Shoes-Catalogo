@@ -68,5 +68,30 @@
     "name": "Onitsuka Tiger Mexico 66",
     "colorway": "Mint / Cream",
     "sizes": "36-39"
+  },
+  "onitsuka-tiger-mexico-66-pink-fuchsia": {
+    "name": "Onitsuka Tiger Mexico 66",
+    "colorway": "Pink / Fuchsia",
+    "sizes": "36-39"
+  },
+  "onitsuka-tiger-mexico-66-black-white": {
+    "name": "Onitsuka Tiger Mexico 66",
+    "colorway": "Black / White",
+    "sizes": "40-44"
+  },
+  "onitsuka-tiger-mexico-66-cream-pink": {
+    "name": "Onitsuka Tiger Mexico 66",
+    "colorway": "Cream / Pink",
+    "sizes": "36-39"
+  },
+  "onitsuka-tiger-mexico-66-white-grey": {
+    "name": "Onitsuka Tiger Mexico 66",
+    "colorway": "White / Grey",
+    "sizes": "36-39"
+  },
+  "onitsuka-tiger-mexico-66-white-pink-2": {
+    "name": "Onitsuka Tiger Mexico 66",
+    "colorway": "White / Pink",
+    "sizes": "36-39"
   }
 }
