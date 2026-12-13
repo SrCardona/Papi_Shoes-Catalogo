@@ -1053,5 +1053,180 @@
     "name": "Jordan 3 Retro",
     "colorway": "Black / Cement Grey / Sail",
     "sizes": "37-44"
+  },
+  "jordan-1-low-x-travis-scott-mocha-dark-mocha-black": {
+    "name": "Jordan 1 Low x Travis Scott Mocha",
+    "colorway": "Dark Mocha / Black",
+    "sizes": "40-45"
+  },
+  "jordan-1-low-x-travis-scott-x-fragment-white-military-blue-black": {
+    "name": "Jordan 1 Low x Travis Scott x Fragment",
+    "colorway": "White / Military Blue / Black",
+    "sizes": "40-45"
+  },
+  "jordan-1-low-x-travis-scott-medium-olive-black": {
+    "name": "Jordan 1 Low x Travis Scott",
+    "colorway": "Medium Olive / Black",
+    "sizes": "40-45"
+  },
+  "jordan-1-low-x-travis-scott-white-university-red": {
+    "name": "Jordan 1 Low x Travis Scott",
+    "colorway": "White / University Red",
+    "sizes": "40-45"
+  },
+  "jordan-1-low-x-travis-scott-reverse-mocha-sail-dark-mocha": {
+    "name": "Jordan 1 Low x Travis Scott Reverse Mocha",
+    "colorway": "Sail / Dark Mocha",
+    "sizes": "40-45"
+  },
+  "jordan-1-low-x-travis-scott-white-black-grey-blue": {
+    "name": "Jordan 1 Low x Travis Scott",
+    "colorway": "White / Black / Grey Blue",
+    "sizes": "40-45"
+  },
+  "jordan-1-low-x-travis-scott-pink-pack-white-pink-brown": {
+    "name": "Jordan 1 Low x Travis Scott Pink Pack",
+    "colorway": "White / Pink / Brown",
+    "sizes": "36-39"
+  },
+  "jordan-1-low-x-travis-scott-sail-university-red": {
+    "name": "Jordan 1 Low x Travis Scott",
+    "colorway": "Sail / University Red",
+    "sizes": "36-44"
+  },
+  "jordan-1-low-x-travis-scott-sail-pink": {
+    "name": "Jordan 1 Low x Travis Scott",
+    "colorway": "Sail / Pink",
+    "sizes": "36-44"
+  },
+  "jordan-1-low-black-patent-white": {
+    "name": "Jordan 1 Low",
+    "colorway": "Black Patent / White",
+    "sizes": "36-44"
+  },
+  "air-jordan-1-retro-high-space-jam-black-patent-white": {
+    "name": "Air Jordan 1 Retro High Space Jam",
+    "colorway": "Black Patent / White",
+    "sizes": "36-44"
+  },
+  "air-jordan-1-retro-high-black-toe-white-black-varsity-red": {
+    "name": "Air Jordan 1 Retro High Black Toe",
+    "colorway": "White / Black / Varsity Red",
+    "sizes": "36-44"
+  },
+  "air-jordan-1-retro-high-pink-sail-burgundy": {
+    "name": "Air Jordan 1 Retro High",
+    "colorway": "Pink / Sail / Burgundy",
+    "sizes": "36-39"
+  },
+  "jordan-1-low-paris-white-football-grey": {
+    "name": "Jordan 1 Low Paris",
+    "colorway": "White / Football Grey",
+    "sizes": "36-39"
+  },
+  "air-jordan-5-retro-alternate-bel-air-white-court-purple-green": {
+    "name": "Air Jordan 5 Retro Alternate Bel-Air",
+    "colorway": "White / Court Purple / Green",
+    "sizes": "40-44"
+  },
+  "air-jordan-5-retro-black-red-purple": {
+    "name": "Air Jordan 5 Retro",
+    "colorway": "Black / Red / Purple",
+    "sizes": "40-44"
+  },
+  "air-jordan-5-retro-fire-red-white-fire-red-black": {
+    "name": "Air Jordan 5 Retro Fire Red",
+    "colorway": "White / Fire Red / Black",
+    "sizes": "40-44"
+  },
+  "air-jordan-1-low-pink-patent": {
+    "name": "Air Jordan 1 Low",
+    "colorway": "Pink Patent",
+    "sizes": "36-39"
+  },
+  "air-jordan-1-low-denim-floral": {
+    "name": "Air Jordan 1 Low",
+    "colorway": "Denim / Floral",
+    "sizes": "36-39"
+  },
+  "air-jordan-1-mid-sail-grey": {
+    "name": "Air Jordan 1 Mid",
+    "colorway": "Sail / Grey",
+    "sizes": "36-39"
+  },
+  "air-jordan-4-retro-white-cement-grey": {
+    "name": "Air Jordan 4 Retro",
+    "colorway": "White / Cement Grey",
+    "sizes": "36-39"
+  },
+  "air-jordan-4-retro-tan-sail": {
+    "name": "Air Jordan 4 Retro",
+    "colorway": "Tan / Sail",
+    "sizes": "36-39"
+  },
+  "air-jordan-4-retro-white-pink": {
+    "name": "Air Jordan 4 Retro",
+    "colorway": "White / Pink",
+    "sizes": "36-39"
+  },
+  "air-jordan-4-retro-grey-suede": {
+    "name": "Air Jordan 4 Retro",
+    "colorway": "Grey Suede",
+    "sizes": "40-44"
+  },
+  "air-jordan-4-retro-white-green": {
+    "name": "Air Jordan 4 Retro",
+    "colorway": "White / Green",
+    "sizes": "40-44"
+  },
+  "air-jordan-5-retro-low-black-fire-red": {
+    "name": "Air Jordan 5 Retro Low",
+    "colorway": "Black / Fire Red",
+    "sizes": "40-44"
+  },
+  "air-jordan-5-retro-low-black-metallic-gold": {
+    "name": "Air Jordan 5 Retro Low",
+    "colorway": "Black / Metallic Gold",
+    "sizes": "40-44"
+  },
+  "air-jordan-5-retro-low-black-red-green": {
+    "name": "Air Jordan 5 Retro Low",
+    "colorway": "Black / Red / Green",
+    "sizes": "40-44"
+  },
+  "air-jordan-5-retro-low-fire-red-white-fire-red-black": {
+    "name": "Air Jordan 5 Retro Low Fire Red",
+    "colorway": "White / Fire Red / Black",
+    "sizes": "40-44"
+  },
+  "air-jordan-4-retro-white-black-grey": {
+    "name": "Air Jordan 4 Retro",
+    "colorway": "White / Black / Grey",
+    "sizes": "40-44"
+  },
+  "air-jordan-1-low-white-grey-crystal": {
+    "name": "Air Jordan 1 Low",
+    "colorway": "White / Grey Crystal",
+    "sizes": "36-39"
+  },
+  "air-jordan-5-retro-midnight-navy": {
+    "name": "Air Jordan 5 Retro",
+    "colorway": "Midnight Navy",
+    "sizes": "40-44"
+  },
+  "air-jordan-5-retro-white-black": {
+    "name": "Air Jordan 5 Retro",
+    "colorway": "White / Black",
+    "sizes": "40-44"
+  },
+  "air-jordan-3-retro-white-cement-gum": {
+    "name": "Air Jordan 3 Retro",
+    "colorway": "White / Cement / Gum",
+    "sizes": "40-44"
+  },
+  "air-jordan-11-retro-black-blue": {
+    "name": "Air Jordan 11 Retro",
+    "colorway": "Black / Blue",
+    "sizes": "40-44"
   }
 }

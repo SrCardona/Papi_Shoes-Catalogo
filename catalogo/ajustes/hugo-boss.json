@@ -264,5 +264,120 @@
     "name": "Hugo Boss Runner",
     "colorway": "Black / White Logo",
     "sizes": "40-44"
+  },
+  "hugo-boss-runner-beige-tan": {
+    "name": "Hugo Boss Runner",
+    "colorway": "Beige / Tan",
+    "sizes": "40-44"
+  },
+  "hugo-boss-runner-white-grey-black": {
+    "name": "Hugo Boss Runner",
+    "colorway": "White / Grey / Black",
+    "sizes": "40-44"
+  },
+  "boss-runner-white-grey": {
+    "name": "BOSS Runner",
+    "colorway": "White / Grey",
+    "sizes": [
+      40,
+      41,
+      42,
+      43
+    ]
+  },
+  "boss-runner-brown-suede": {
+    "name": "BOSS Runner",
+    "colorway": "Brown Suede",
+    "sizes": [
+      40,
+      41,
+      42,
+      43
+    ]
+  },
+  "boss-runner-cream-brown": {
+    "name": "BOSS Runner",
+    "colorway": "Cream / Brown",
+    "sizes": [
+      45
+    ]
+  },
+  "boss-runner-grey-black-white": {
+    "name": "BOSS Runner",
+    "colorway": "Grey / Black / White",
+    "sizes": [
+      40,
+      43
+    ]
+  },
+  "boss-runner-tan": {
+    "name": "BOSS Runner",
+    "colorway": "Tan",
+    "sizes": "40-44"
+  },
+  "boss-runner-olive-black-yellow": {
+    "name": "BOSS Runner",
+    "colorway": "Olive / Black / Yellow",
+    "sizes": "40-44"
+  },
+  "boss-runner-dark-grey": {
+    "name": "BOSS Runner",
+    "colorway": "Dark Grey",
+    "sizes": "40-44"
+  },
+  "boss-runner-grey-black": {
+    "name": "BOSS Runner",
+    "colorway": "Grey / Black",
+    "sizes": "40-44"
+  },
+  "boss-runner-cream-navy": {
+    "name": "BOSS Runner",
+    "colorway": "Cream / Navy",
+    "sizes": "40-44"
+  },
+  "boss-runner-navy-grey": {
+    "name": "BOSS Runner",
+    "colorway": "Navy / Grey",
+    "sizes": "40-44"
+  },
+  "boss-runner-black-grey": {
+    "name": "BOSS Runner",
+    "colorway": "Black / Grey",
+    "sizes": "40-44"
+  },
+  "boss-runner-black-monogram": {
+    "name": "BOSS Runner",
+    "colorway": "Black Monogram",
+    "sizes": "40-44"
+  },
+  "boss-runner-black-red-sole": {
+    "name": "BOSS Runner",
+    "colorway": "Black / Red Sole",
+    "sizes": "40-44"
+  },
+  "boss-runner-black-white": {
+    "name": "BOSS Runner",
+    "colorway": "Black / White",
+    "sizes": "40-44"
+  },
+  "boss-runner-black-white-stripe": {
+    "name": "BOSS Runner",
+    "colorway": "Black / White Stripe",
+    "sizes": "40-44"
+  },
+  "boss-runner-black-gold": {
+    "name": "BOSS Runner",
+    "colorway": "Black / Gold",
+    "sizes": "40-44"
+  },
+  "boss-runner-black-grey-heel": {
+    "name": "BOSS Runner",
+    "colorway": "Black / Grey Heel",
+    "sizes": "40-44"
+  },
+  "boss-runner-black-white-tan": {
+    "name": "BOSS Runner",
+    "colorway": "Black / White / Tan",
+    "sizes": "40-44"
   }
 }

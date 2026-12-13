@@ -138,5 +138,145 @@
     "name": "On Running Trail White / Grey",
     "colorway": "White / Grey",
     "sizes": "37-44"
+  },
+  "on-running-grey-black-lime": {
+    "name": "On Running Grey / Black / Lime",
+    "colorway": "Grey / Black / Lime",
+    "sizes": "40-44"
+  },
+  "on-running-lavender": {
+    "name": "On Running Lavender",
+    "colorway": "Lavender",
+    "sizes": "40-44"
+  },
+  "on-running-cream-white": {
+    "name": "On Running Cream / White",
+    "colorway": "Cream / White",
+    "sizes": "40-44"
+  },
+  "on-running-triple-white": {
+    "name": "On Running Triple White",
+    "colorway": "Triple White",
+    "sizes": "40-44"
+  },
+  "on-running-white-gum": {
+    "name": "On Running White / Gum",
+    "colorway": "White / Gum",
+    "sizes": "40-44"
+  },
+  "on-running-taupe-black": {
+    "name": "On Running Taupe / Black",
+    "colorway": "Taupe / Black",
+    "sizes": "40-44"
+  },
+  "on-running-olive-grey": {
+    "name": "On Running Olive / Grey",
+    "colorway": "Olive / Grey",
+    "sizes": "40-44"
+  },
+  "on-running-light-blue-black": {
+    "name": "On Running Light Blue / Black",
+    "colorway": "Light Blue / Black",
+    "sizes": "40-44"
+  },
+  "on-running-black-lime": {
+    "name": "On Running Black / Lime",
+    "colorway": "Black / Lime",
+    "sizes": "40-44"
+  },
+  "on-running-navy-white": {
+    "name": "On Running Navy / White",
+    "colorway": "Navy / White",
+    "sizes": "40-44"
+  },
+  "on-running-white-black": {
+    "name": "On Running White / Black",
+    "colorway": "White / Black",
+    "sizes": "40-44"
+  },
+  "on-running-white-royal-blue": {
+    "name": "On Running White / Royal Blue",
+    "colorway": "White / Royal Blue",
+    "sizes": "40-44"
+  },
+  "on-running-black-white": {
+    "name": "On Running Black / White",
+    "colorway": "Black / White",
+    "sizes": "40-44"
+  },
+  "on-running-cream-pink": {
+    "name": "On Running Cream / Pink",
+    "colorway": "Cream / Pink",
+    "sizes": "40-44"
+  },
+  "on-running-white-red-black": {
+    "name": "On Running White / Red / Black",
+    "colorway": "White / Red / Black",
+    "sizes": "40-44"
+  },
+  "on-running-purple-lime": {
+    "name": "On Running Purple / Lime",
+    "colorway": "Purple / Lime",
+    "sizes": "40-44"
+  },
+  "on-running-grey-coral": {
+    "name": "On Running Grey / Coral",
+    "colorway": "Grey / Coral",
+    "sizes": "40-44"
+  },
+  "on-running-light-blue-white": {
+    "name": "On Running Light Blue / White",
+    "colorway": "Light Blue / White",
+    "sizes": "40-44"
+  },
+  "on-running-teal-black": {
+    "name": "On Running Teal / Black",
+    "colorway": "Teal / Black",
+    "sizes": "40-44"
+  },
+  "on-running-grey-navy-2": {
+    "name": "On Running Grey / Navy",
+    "colorway": "Grey / Navy",
+    "sizes": "36-44"
+  },
+  "on-running-triple-black": {
+    "name": "On Running Triple Black",
+    "colorway": "Triple Black",
+    "sizes": "40-44"
+  },
+  "on-running-royal-blue-white": {
+    "name": "On Running Royal Blue / White",
+    "colorway": "Royal Blue / White",
+    "sizes": "40-44"
+  },
+  "on-running-white-navy-grey": {
+    "name": "On Running White / Navy / Grey",
+    "colorway": "White / Navy / Grey",
+    "sizes": "36-39"
+  },
+  "on-running-black-white-2": {
+    "name": "On Running Black / White",
+    "colorway": "Black / White",
+    "sizes": "40-44"
+  },
+  "on-running-black-cream": {
+    "name": "On Running Black / Cream",
+    "colorway": "Black / Cream",
+    "sizes": "36-39"
+  },
+  "on-running-cream-pink-2": {
+    "name": "On Running Cream / Pink",
+    "colorway": "Cream / Pink",
+    "sizes": "36-39"
+  },
+  "on-running-grey-cream": {
+    "name": "On Running Grey / Cream",
+    "colorway": "Grey / Cream",
+    "sizes": "40-44"
+  },
+  "on-running-grey-lime-2": {
+    "name": "On Running Grey / Lime",
+    "colorway": "Grey / Lime",
+    "sizes": "40-44"
   }
 }

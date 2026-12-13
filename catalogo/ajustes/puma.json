@@ -267,5 +267,25 @@
     "name": "Puma Suede XL BMW M Motorsport",
     "colorway": "Tan",
     "sizes": "40-44"
+  },
+  "puma-rider-cream-grey": {
+    "name": "Puma Rider",
+    "colorway": "Cream / Grey",
+    "sizes": "40-44"
+  },
+  "puma-180-cream": {
+    "name": "Puma-180",
+    "colorway": "Cream",
+    "sizes": "40-44"
+  },
+  "puma-park-lifestyle-white-navy-brown": {
+    "name": "Puma Park Lifestyle",
+    "colorway": "White / Navy / Brown",
+    "sizes": "36-39"
+  },
+  "puma-180-grey-black": {
+    "name": "Puma-180",
+    "colorway": "Grey / Black",
+    "sizes": "36-39"
   }
 }

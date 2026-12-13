@@ -198,5 +198,20 @@
     "name": "Louis Vuitton Trainer",
     "colorway": "Grey Denim Monogram / White",
     "sizes": "40-44"
+  },
+  "louis-vuitton-trainer-white-light-blue": {
+    "name": "Louis Vuitton Trainer",
+    "colorway": "White / Light Blue",
+    "sizes": "40-44"
+  },
+  "louis-vuitton-trainer-white-brown-2": {
+    "name": "Louis Vuitton Trainer",
+    "colorway": "White / Brown",
+    "sizes": "40-44"
+  },
+  "louis-vuitton-trainer-black-gum-2": {
+    "name": "Louis Vuitton Trainer",
+    "colorway": "Black / Gum",
+    "sizes": "40-44"
   }
 }

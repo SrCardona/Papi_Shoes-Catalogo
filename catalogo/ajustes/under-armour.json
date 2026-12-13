@@ -38,5 +38,77 @@
     "name": "Under Armour Storm",
     "colorway": "Light Blue / Grey",
     "sizes": "40-44"
+  },
+  "under-armour-hovr-white-yellow-gold": {
+    "name": "Under Armour HOVR",
+    "colorway": "White / Yellow / Gold",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  },
+  "under-armour-hovr-triple-red": {
+    "name": "Under Armour HOVR",
+    "colorway": "Triple Red",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ]
+  },
+  "under-armour-hovr-black-white": {
+    "name": "Under Armour HOVR",
+    "colorway": "Black / White",
+    "sizes": [
+      41
+    ]
+  },
+  "under-armour-hovr-white-black-green": {
+    "name": "Under Armour HOVR",
+    "colorway": "White / Black / Green",
+    "sizes": [
+      40,
+      41
+    ]
+  },
+  "under-armour-bota-triple-black": {
+    "name": "Under Armour Bota Triple Black",
+    "colorway": "Triple Black",
+    "sizes": "40-44"
+  },
+  "under-armour-bota-black-grey": {
+    "name": "Under Armour Bota Black / Grey",
+    "colorway": "Black / Grey",
+    "sizes": "40-44"
+  },
+  "under-armour-bota-triple-black-2": {
+    "name": "Under Armour Bota Triple Black",
+    "colorway": "Triple Black",
+    "sizes": "40-44"
+  },
+  "under-armour-bota-triple-black-3": {
+    "name": "Under Armour Bota Triple Black",
+    "colorway": "Triple Black",
+    "sizes": "36-39"
+  },
+  "under-armour-bota-triple-black-4": {
+    "name": "Under Armour Bota Triple Black",
+    "colorway": "Triple Black",
+    "sizes": "36-39"
+  },
+  "under-armour-bota-triple-black-5": {
+    "name": "Under Armour Bota Triple Black",
+    "colorway": "Triple Black",
+    "sizes": "36-39"
+  },
+  "under-armour-bota-triple-black-6": {
+    "name": "Under Armour Bota Triple Black",
+    "colorway": "Triple Black",
+    "sizes": "36-39"
   }
 }

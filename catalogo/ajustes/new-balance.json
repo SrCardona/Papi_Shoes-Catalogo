@@ -407,5 +407,205 @@
     "name": "New Balance 550",
     "colorway": "Sea Salt / Brown",
     "sizes": "40-44"
+  },
+  "new-balance-530-black-white-silver": {
+    "name": "New Balance 530",
+    "colorway": "Black / White / Silver",
+    "sizes": "36-39"
+  },
+  "new-balance-fresh-foam-orange-lime": {
+    "name": "New Balance Fresh Foam",
+    "colorway": "Orange / Lime",
+    "sizes": "36-39"
+  },
+  "new-balance-white-teal-volt": {
+    "name": "New Balance White / Teal / Volt",
+    "colorway": "White / Teal / Volt",
+    "sizes": "36-44"
+  },
+  "new-balance-1000-green-white": {
+    "name": "New Balance 1000",
+    "colorway": "Green / White",
+    "sizes": "40-44"
+  },
+  "new-balance-elipse-teal-volt": {
+    "name": "New Balance Elipse",
+    "colorway": "Teal / Volt",
+    "sizes": "40-44"
+  },
+  "new-balance-elipse-white-orange": {
+    "name": "New Balance Elipse",
+    "colorway": "White / Orange",
+    "sizes": "40-44"
+  },
+  "new-balance-elipse-grey-black": {
+    "name": "New Balance Elipse",
+    "colorway": "Grey / Black",
+    "sizes": "40-44"
+  },
+  "new-balance-elipse-white-grey": {
+    "name": "New Balance Elipse",
+    "colorway": "White / Grey",
+    "sizes": "40-44"
+  },
+  "new-balance-elipse-white-royal-blue": {
+    "name": "New Balance Elipse",
+    "colorway": "White / Royal Blue",
+    "sizes": "40-44"
+  },
+  "new-balance-elipse-white-silver": {
+    "name": "New Balance Elipse",
+    "colorway": "White / Silver",
+    "sizes": "36-39"
+  },
+  "new-balance-elipse-white-lilac": {
+    "name": "New Balance Elipse",
+    "colorway": "White / Lilac",
+    "sizes": "36-39"
+  },
+  "new-balance-elipse-black-white": {
+    "name": "New Balance Elipse",
+    "colorway": "Black / White",
+    "sizes": "36-39"
+  },
+  "new-balance-elipse-white-orange-2": {
+    "name": "New Balance Elipse",
+    "colorway": "White / Orange",
+    "sizes": "36-39"
+  },
+  "new-balance-elipse-cream": {
+    "name": "New Balance Elipse",
+    "colorway": "Cream",
+    "sizes": "36-39"
+  },
+  "new-balance-9060-black-white": {
+    "name": "New Balance 9060",
+    "colorway": "Black / White",
+    "sizes": "36-39"
+  },
+  "new-balance-9060-black-cream": {
+    "name": "New Balance 9060",
+    "colorway": "Black / Cream",
+    "sizes": "36-39"
+  },
+  "new-balance-9060-sea-salt-brown-green": {
+    "name": "New Balance 9060",
+    "colorway": "Sea Salt / Brown / Green",
+    "sizes": "36-39"
+  },
+  "new-balance-9060-cream-pink": {
+    "name": "New Balance 9060",
+    "colorway": "Cream / Pink",
+    "sizes": "36-39"
+  },
+  "new-balance-9060-triple-white": {
+    "name": "New Balance 9060",
+    "colorway": "Triple White",
+    "sizes": "36-39"
+  },
+  "new-balance-9060-white-grey": {
+    "name": "New Balance 9060",
+    "colorway": "White / Grey",
+    "sizes": "36-39"
+  },
+  "new-balance-9060-white-silver": {
+    "name": "New Balance 9060",
+    "colorway": "White / Silver",
+    "sizes": "36-39"
+  },
+  "new-balance-530-white-cream": {
+    "name": "New Balance 530",
+    "colorway": "White / Cream",
+    "sizes": "36-39"
+  },
+  "new-balance-530-black-white": {
+    "name": "New Balance 530",
+    "colorway": "Black / White",
+    "sizes": "36-39"
+  },
+  "new-balance-530-triple-white": {
+    "name": "New Balance 530",
+    "colorway": "Triple White",
+    "sizes": "36-39"
+  },
+  "new-balance-1906r-brown-grey": {
+    "name": "New Balance 1906R",
+    "colorway": "Brown / Grey",
+    "sizes": "40-44"
+  },
+  "new-balance-9060-grey-black": {
+    "name": "New Balance 9060",
+    "colorway": "Grey / Black",
+    "sizes": "40-44"
+  },
+  "new-balance-grey-white": {
+    "name": "New Balance Grey / White",
+    "colorway": "Grey / White",
+    "sizes": "40-44"
+  },
+  "new-balance-grey-volt": {
+    "name": "New Balance Grey / Volt",
+    "colorway": "Grey / Volt",
+    "sizes": "40-44"
+  },
+  "new-balance-black-grey": {
+    "name": "New Balance Black / Grey",
+    "colorway": "Black / Grey",
+    "sizes": "40-44"
+  },
+  "new-balance-black-white": {
+    "name": "New Balance Black / White",
+    "colorway": "Black / White",
+    "sizes": "40-44"
+  },
+  "new-balance-mauve-purple": {
+    "name": "New Balance Mauve / Purple",
+    "colorway": "Mauve / Purple",
+    "sizes": "36-39"
+  },
+  "new-balance-lilac-white": {
+    "name": "New Balance Lilac / White",
+    "colorway": "Lilac / White",
+    "sizes": "36-39"
+  },
+  "new-balance-530-cream-pink-teal": {
+    "name": "New Balance 530",
+    "colorway": "Cream / Pink / Teal",
+    "sizes": "36-39"
+  },
+  "new-balance-530-white-silver": {
+    "name": "New Balance 530",
+    "colorway": "White / Silver",
+    "sizes": "36-39"
+  },
+  "new-balance-530-black-silver": {
+    "name": "New Balance 530",
+    "colorway": "Black / Silver",
+    "sizes": "36-44"
+  },
+  "new-balance-530-grey-burgundy": {
+    "name": "New Balance 530",
+    "colorway": "Grey / Burgundy",
+    "sizes": "40-44"
+  },
+  "new-balance-530-white-silver-grey": {
+    "name": "New Balance 530",
+    "colorway": "White / Silver / Grey",
+    "sizes": "40-44"
+  },
+  "new-balance-530-triple-black": {
+    "name": "New Balance 530",
+    "colorway": "Triple Black",
+    "sizes": "40-44"
+  },
+  "new-balance-574-grey-navy": {
+    "name": "New Balance 574",
+    "colorway": "Grey / Navy",
+    "sizes": "40-44"
+  },
+  "new-balance-9060-grey": {
+    "name": "New Balance 9060",
+    "colorway": "Grey",
+    "sizes": "36-39"
   }
 }
