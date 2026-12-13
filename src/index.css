@@ -713,6 +713,19 @@
   }
 }
 
+/* Guirnalda de pino sobre el altar: los bombillos titilan como los de la
+   barra, con el mismo desfase por color. */
+.guirnalda .bombillo {
+  fill: var(--color-navidad-oro);
+  filter: drop-shadow(0 0 3px var(--color-navidad-oro));
+  animation: titilar 1.6s ease-in-out infinite alternate;
+}
+.guirnalda .bombillo:nth-of-type(2n) {
+  fill: var(--color-lapis-texto);
+  filter: drop-shadow(0 0 3px var(--color-lapis-texto));
+  animation-delay: 0.8s;
+}
+
 /* Nieve colgando del borde de arriba de cada tarjeta de par. Va dentro de la
    tarjeta y no asomando por encima: `content-visibility: auto` recorta lo que
    se sale de ella. Cabe en los 10 px de aire sobre la foto, sin tocarla.
