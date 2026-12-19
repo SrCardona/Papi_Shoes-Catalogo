@@ -109,7 +109,7 @@ function descripcionDe(par) {
   const tallas = par.sizes?.length
     ? ` Tallas ${par.sizes[0]} a ${par.sizes[par.sizes.length - 1]}.`
     : '';
-  return `${linea}.${color} ${precioEnPesos(par.price)}.${blackFridayDe(par)}${tallas} Cotiza por WhatsApp.`;
+  return `${linea}.${color} ${precioEnPesos(precioDe(par))}.${blackFridayDe(par)}${tallas} Cotiza por WhatsApp.`;
 }
 
 /* Black Friday (ver `src/lib/temporada.ts`): la ficha es un archivo estático
@@ -118,6 +118,19 @@ function descripcionDe(par) {
    precio normal y una frase que, vencida, solo queda vieja, no engañosa. */
 const FIN_BLACK_FRIDAY = Date.parse('2026-12-01T00:00:00-05:00');
 const PRECIO_BLACK_FRIDAY = 164_900;
+
+/* Precio de fin de año (ver `src/lib/temporada.ts`): Sneakers a 199.900 hasta
+   el 3 de enero. Aquí sí va, porque es una subida: una ficha con el precio
+   viejo anunciaría 20.000 menos de lo que se cobra. La ficha se escribe al
+   compilar, así que hay que volver a desplegar el 4 de enero para que vuelva
+   al precio del catálogo; mientras tanto solo queda alta, nunca baja. */
+const FIN_PRECIO_TEMPORADA = Date.parse('2027-01-04T00:00:00-05:00');
+const PRECIO_TEMPORADA = 199_900;
+
+function precioDe(par) {
+  if (Date.now() < FIN_PRECIO_TEMPORADA && par.category === 'general') return PRECIO_TEMPORADA;
+  return par.price;
+}
 
 function blackFridayDe(par) {
   const vigente = Date.now() < FIN_BLACK_FRIDAY;
@@ -151,7 +164,7 @@ function datosEstructurados(par, url, foto) {
       '@type': 'Offer',
       url,
       priceCurrency: 'COP',
-      price: Number(par.price),
+      price: Number(precioDe(par)),
       availability: disponible,
       itemCondition: 'https://schema.org/NewCondition',
       /* La misma tienda que describe el bloque de `index.html`. */

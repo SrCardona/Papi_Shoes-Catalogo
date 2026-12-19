@@ -72,8 +72,35 @@ export function entraABlackFriday(s: Sneaker): boolean {
  * sin daño: un par que ya vale 164.900 no vuelve a entrar.
  */
 export function conPrecioVigente(s: Sneaker): Sneaker {
-  if (!esBlackFriday() || !entraABlackFriday(s)) return s;
-  return { ...s, price: PRECIO_BLACK_FRIDAY, originalPrice: s.price };
+  if (esBlackFriday() && entraABlackFriday(s)) {
+    return { ...s, price: PRECIO_BLACK_FRIDAY, originalPrice: s.price };
+  }
+  if (esPrecioTemporada() && s.category === 'general') {
+    return { ...s, price: PRECIO_TEMPORADA };
+  }
+  return s;
+}
+
+/* ═══ PRECIO DE FIN DE AÑO ════════════════════════════════════════════════
+   Decisión del dueño (19-dic-2026): del 19 de diciembre al 3 de enero toda la
+   línea Sneakers vale 199.900, cueste lo que cueste en el catálogo, y se
+   sigue tachando el "antes" de cada par (209.900 a 239.900, todos mayores).
+   Igual que Black Friday, se cambia al mostrarlo: el 4 de enero cada par
+   vuelve solo a su precio del catálogo. Originales no entran. */
+
+export const PRECIO_TEMPORADA = 199_900;
+const INICIO_PRECIO_TEMPORADA = Date.parse('2026-12-19T00:00:00-05:00');
+/** Primer instante sin él: el 3 de enero es el último día. */
+const FIN_PRECIO_TEMPORADA = Date.parse('2027-01-04T00:00:00-05:00');
+
+/** `?temporada=si` / `?temporada=no` lo fuerzan para revisar. */
+export function esPrecioTemporada(ahora: number = Date.now()): boolean {
+  if (typeof window !== 'undefined') {
+    const forzada = new URLSearchParams(window.location.search).get('temporada');
+    if (forzada === 'si') return true;
+    if (forzada === 'no') return false;
+  }
+  return ahora >= INICIO_PRECIO_TEMPORADA && ahora < FIN_PRECIO_TEMPORADA;
 }
 
 /**
