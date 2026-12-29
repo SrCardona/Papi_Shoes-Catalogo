@@ -19,7 +19,7 @@ import { SizeGuide } from '../components/ui/SizeGuide';
 import { Colonnade } from '../components/ui/SneakerColumn';
 import { SectionHeader } from '../components/ui/SectionHeader';
 import { NO_ES_MARCA } from '../lib/marcas';
-import { conPrecioVigente } from '../lib/temporada';
+import { conPrecioVigente, esBlackFriday } from '../lib/temporada';
 import { noIndexar, ponMetadatos } from '../lib/meta';
 import { CuentaRegresivaCorta } from '../components/blackfriday/CuentaRegresiva';
 import {
@@ -57,7 +57,10 @@ function ProductView({ id }: { id?: string }) {
     () => (guardado ? conPrecioVigente(guardado) : undefined),
     [guardado],
   );
-  const enBlackFriday = Boolean(guardado && sneaker !== guardado);
+  /* Solo en Black Friday: el precio de fin de año también cambia el par, pero
+     no lleva rótulo ni cuenta regresiva (la cuenta es la de Black Friday y,
+     vencida, mostraba "Termina en 00 h 00 min"). */
+  const enBlackFriday = Boolean(guardado && sneaker !== guardado && esBlackFriday());
   const igUrl = instagramUrl(settings.instagramHandle);
 
   const [imageIndex, setImageIndex] = useState(0);
